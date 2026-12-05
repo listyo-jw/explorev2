@@ -33,6 +33,7 @@ import { ALL_LISTINGS }        from "./components/listingsData";
 // ── View imports ──────────────────────────────────────────────────────────────
 import { ShopView }            from "./components/ShopView";
 import { ExploreView }         from "./components/ExploreView";
+import { ExploreV2View }       from "./components/ExploreV2View";
 import { SavedView }           from "./components/SavedView";
 import { MessagesView }        from "./components/MessagesView";
 import { MapView }             from "./components/MapView";
@@ -74,6 +75,19 @@ function ExploreRoute() {
   const { handleOpenDM, handleRepost, darkMode, navResetKey } = useAppContext();
   return (
     <ExploreView
+      onOpenDM={handleOpenDM}
+      onRepost={item => { handleRepost(item); navigate("/home"); }}
+      darkMode={darkMode}
+      navResetKey={navResetKey}
+    />
+  );
+}
+
+function ExploreV2Route() {
+  const navigate = useNavigate();
+  const { handleOpenDM, handleRepost, darkMode, navResetKey } = useAppContext();
+  return (
+    <ExploreV2View
       onOpenDM={handleOpenDM}
       onRepost={item => { handleRepost(item); navigate("/home"); }}
       darkMode={darkMode}
@@ -187,6 +201,7 @@ export const router = createBrowserRouter([
       // Primary nav routes
       { path: "home",             Component: ShopRoute          },
       { path: "explore",          Component: ExploreRoute       },
+      { path: "explore-v2",       Component: ExploreV2Route     }, // Mapbox + neighborhood polygons (prototype)
       { path: "saved",            Component: SavedRoute         },
       { path: "messages",         Component: MessagesRoute      },
       { path: "listings",         Component: ListingsRoute      },

@@ -605,6 +605,7 @@ const PLACES_LD = {
 const ROUTE_LABELS: Record<string, string> = {
   home:          "Home",
   explore:       "Explore",
+  "explore-v2":  "Explore v2",
   listings:      "Map Listings",
   places:        "Places",
   saved:         "Saved",

@@ -1,5 +1,6 @@
 import React, { useRef, useEffect, useCallback, useMemo, memo } from "react";
-import { MapContainer, TileLayer, Marker, Circle, Polyline, useMap } from "react-leaflet";
+import { MapContainer, TileLayer, Marker, Circle, Polyline, Polygon, Tooltip, useMap } from "react-leaflet";
+import { AREAS, PLACE_BY_ID, MARKET_CIRCLE, combinedBounds, type Place } from "./geo/places";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { Plus, Minus, Navigation2 } from "lucide-react";
@@ -453,6 +454,9 @@ export function MapView({
   onMapBoundsChange,
   searchAsMapMoves,
   routeLine,
+  selectedPlaceIds,
+  showAreaOutlines,
+  onPlaceClick,
 }: {
   darkMode: boolean;
   selectedNodeId?: number | null;
@@ -491,6 +495,12 @@ export function MapView({
    * and flies the map to show both endpoints.
    */
   routeLine?: { from: [number, number]; to: [number, number] } | null;
+  /** Shop by Neighborhood (prototype): ids of selected Areas / neighborhoods to outline + fit. */
+  selectedPlaceIds?: string[];
+  /** Draw faint outlines of every Listyo Area plus the 30-mile market circle. */
+  showAreaOutlines?: boolean;
+  /** Clicking a drawn Area / neighborhood shape. */
+  onPlaceClick?: (placeId: string) => void;
 }) {
   const mapRef = useRef<L.Map | null>(null);
   const useListingPins = listingPins && listingPins.length > 0;
@@ -602,6 +612,21 @@ export function MapView({
     }
   }, [routeLine]);
 
+  // ── Shop by Neighborhood: fit map to the selected shapes ───────────────────
+  const selectedKey = (selectedPlaceIds ?? []).join("|");
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    const b = combinedBounds(selectedPlaceIds ?? []);
+    try {
+      safeInvalidateSize(map);
+      if (b) map.flyToBounds(L.latLngBounds(b).pad(0.08), { animate: true, duration: 0.8, paddingTopLeft: [panOffset ?? 0, 0] });
+    } catch (_) { /* map not ready */ }
+  }, [selectedKey]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const toLatLngs = (p: Place) => p.polygons.map(poly => poly.map(ring => ring.map(([lng, lat]) => [lat, lng] as [number, number])));
+  const selectedPlaces = (selectedPlaceIds ?? []).map(id => PLACE_BY_ID.get(id)).filter(Boolean) as Place[];
+
   return (
     <div className="relative w-full h-full overflow-hidden">
 
@@ -635,6 +660,26 @@ export function MapView({
             active={!!searchAsMapMoves}
           />
         )}
+
+        {/* ── Shop by Neighborhood (prototype): market circle + Area outlines ── */}
+        {showAreaOutlines && (
+          <Polyline positions={MARKET_CIRCLE.map(([lng, lat]) => [lat, lng] as [number, number])}
+            pathOptions={{ color: "#71717a", weight: 1.5, opacity: 0.7, dashArray: "6 6" }} interactive={false} />
+        )}
+        {showAreaOutlines && AREAS.map(area => (
+          <Polygon key={`area-outline-${area.id}`} positions={toLatLngs(area)}
+            pathOptions={{ color: "#71717a", weight: 1, opacity: 0.45, fillOpacity: 0.02, fillColor: "#71717a" }}
+            eventHandlers={{ click: () => onPlaceClick?.(area.id) }}>
+            <Tooltip sticky direction="top" opacity={0.9}>{area.name}</Tooltip>
+          </Polygon>
+        ))}
+        {selectedPlaces.map(place => (
+          <Polygon key={`sel-${place.id}`} positions={toLatLngs(place)}
+            pathOptions={{ color: "#18181b", weight: 2.5, opacity: 0.9, fillColor: "#18181b", fillOpacity: 0.08 }}
+            eventHandlers={{ click: () => onPlaceClick?.(place.id) }}>
+            <Tooltip sticky direction="top" opacity={0.95}>{place.name}</Tooltip>
+          </Polygon>
+        ))}
 
         {/* Privacy circles — rendered UNDER pins for hideAddress listings.
             Clicking the circle opens the carousel just like a normal pin click.
@@ -732,6 +777,13 @@ export function MapView({
           Swap <code className="font-mono text-amber-300 mx-1">TileLayer url</code> for your MapBox style URL when ready
         </span>
       </div>
+
+      {selectedPlaces.length > 0 && (
+        <div className="absolute bottom-3 left-3 z-[1000] rounded-full px-3 py-1 shadow"
+          style={{ fontSize: 11, backgroundColor: "var(--card)", color: "var(--muted-foreground)", border: "1px solid var(--border)" }}>
+          Boundaries are approximate
+        </div>
+      )}
 
       {/* ── Zoom + reset controls — TOP RIGHT ── */}
       {!hideZoomControls && (

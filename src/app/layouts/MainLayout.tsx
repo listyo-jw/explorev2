@@ -23,7 +23,7 @@ import { useEffect, useRef } from "react";
 
 // Routes that need overflow-hidden + relative on <main>
 const OVERFLOW_HIDDEN_ROUTES = new Set([
-  "listings", "explore", "create", "messages",
+  "listings", "explore", "explore-v2", "create", "messages",
   "saved", "recents", "referrals", "home", "places", "settings",
   // Create Listing prototype flow — each screen manages its own internal scroll
   "start", "required-fields", "full-details", "order",
@@ -31,7 +31,7 @@ const OVERFLOW_HIDDEN_ROUTES = new Set([
 
 // Routes that use a coloured background (vs transparent/map)
 const PLAIN_BG_ROUTES_EXCLUDE = new Set([
-  "listings", "home", "explore", "create", "places",
+  "listings", "home", "explore", "explore-v2", "create", "places",
   "start", "required-fields", "full-details", "order",
 ]);
 

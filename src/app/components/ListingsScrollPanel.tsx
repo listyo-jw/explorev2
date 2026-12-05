@@ -14,6 +14,9 @@ import { useAppContext } from "../AppContext";
 import { useMobileSidebar } from "../contexts/MobileSidebarContext";
 // MobileSidebarPanel removed — rendered once globally by MainLayout via <MobileSidebar />
 import { MapView } from "./MapView";
+import { MapboxMapView } from "./MapboxMapView";
+import { NeighborhoodPicker } from "./NeighborhoodPicker";
+import { matchesSelectedPlaces, placeLabel } from "./geo/places";
 import { ALL_LISTINGS, BATCH_SIZE, INITIAL_COUNT, ListingItem, getPrivacyLocation } from "./listingsData";
 import { ListingDetail } from "./ListingDetail";
 import logoImage from "figma:asset/ecc9adea65c180b0e4a86ca88b13420fa2897dc7.png";
@@ -363,7 +366,7 @@ function ListingCard2({
           <p className="flex items-center gap-0.5 truncate"
             style={{ fontSize: "var(--text-body3)", fontFamily: "var(--font-family-base)", color: "var(--text-muted)" }}>
             <MapPin size={10} className="flex-shrink-0" aria-hidden="true" />
-            {item.hideAddress ? getPrivacyLocation(item.id) : item.location.split(",")[0]}
+            {placeLabel(item.lat, item.lng) ?? (item.hideAddress ? getPrivacyLocation(item.id) : item.location.split(",")[0])}
           </p>
         </div>
         <div className="flex items-center gap-0.5 flex-shrink-0">
@@ -439,10 +442,13 @@ export interface ListingsScrollPanelProps {
   darkMode?: boolean;
   /** Increments each time a nav item is tapped — triggers a full state reset. */
   navResetKey?: number;
+  /** Explore v2: render the Mapbox GL map instead of the Leaflet map. */
+  mapEngine?: "leaflet" | "mapbox";
 }
 
 // ─── Main Component ───────────────────────────────────────────────────────────
-export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMode = false, navResetKey = 0 }: ListingsScrollPanelProps) {
+export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMode = false, navResetKey = 0, mapEngine = "leaflet" }: ListingsScrollPanelProps) {
+  const MapComponent = (mapEngine === "mapbox" ? MapboxMapView : MapView) as typeof MapView;
   const { isLiked: isLikedCtx, toggleLike } = useLikedListings();
   const { darkMode: appDarkMode, setDarkMode } = useAppContext();
   const { toggle: toggleMobileMenu } = useMobileSidebar();
@@ -455,6 +461,8 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
   const [searchFocused,    setSearchFocused   ] = useState(false);
   const [locationFocused,  setLocationFocused ] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>("all");
+  // Shop by Neighborhood (prototype): selected Listyo Area / neighborhood ids
+  const [selectedPlaceIds, setSelectedPlaceIds] = useState<string[]>([]);
   const [selectedSort,     setSelectedSort    ] = useState<SortOption>("recent");
   const [layoutMode,       setLayoutMode      ] = useState<LayoutMode>(() => (localStorage.getItem("savedView_layoutMode") as LayoutMode) ?? "grid");
   const [selectedLocation, setSelectedLocation] = useState("Austin Metro Area");
@@ -570,6 +578,7 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
     setLocationFocused(false);
     setSearchQuery("");
     setSelectedCategory("all");
+    setSelectedPlaceIds([]);
     setSubFilters({});
     setActiveSubMenu(null);
     setSortOpen(false);
@@ -850,6 +859,11 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
       items = items.filter(i => i.lat <= north && i.lat >= south && i.lng <= east && i.lng >= west);
     }
 
+    // ── Shop by Neighborhood: keep listings inside any selected shape (true point) ──
+    if (selectedPlaceIds.length) {
+      items = items.filter(i => matchesSelectedPlaces(i.lat, i.lng, selectedPlaceIds));
+    }
+
     if (selectedCategory !== "all") {
       items = items.filter(i => i.category === selectedCategory);
       const catSubs   = categorySubcategories[selectedCategory];
@@ -872,7 +886,22 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
         default:           return parseTimeAgo(b.timeAgo) - parseTimeAgo(a.timeAgo);
       }
     });
-  }, [baseItems, deletedIds, mapBoundsFilter, selectedCategory, subFilters, searchQuery, selectedSort]);
+  }, [baseItems, deletedIds, mapBoundsFilter, selectedCategory, subFilters, searchQuery, selectedSort, selectedPlaceIds]);
+
+  // Counts shown in the neighborhood picker — respect category + search, ignore the place filter itself.
+  const placeCountBase = useMemo(() => {
+    let items = baseItems.filter(i => !deletedIds.has(i.id));
+    if (selectedCategory !== "all") items = items.filter(i => i.category === selectedCategory);
+    if (searchQuery.trim()) {
+      const q = searchQuery.toLowerCase();
+      items = items.filter(i => i.title.toLowerCase().includes(q) || i.description.toLowerCase().includes(q));
+    }
+    return items;
+  }, [baseItems, deletedIds, selectedCategory, searchQuery]);
+  const countForPlace = useCallback(
+    (placeId: string) => placeCountBase.filter(i => matchesSelectedPlaces(i.lat, i.lng, [placeId])).length,
+    [placeCountBase]
+  );
 
   const displayedItems = filteredItems.slice(0, visibleCount);
   const hasMore        = visibleCount < filteredItems.length;
@@ -1237,6 +1266,7 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
             </button>
           ) : (
             <div style={{ display: "contents" }}>
+              <NeighborhoodPicker selectedIds={selectedPlaceIds} onChange={setSelectedPlaceIds} countFor={countForPlace} />
               {ALL_CATEGORIES.map(cat => {
                 const isActive = selectedCategory === cat.id;
                 const subOpen  = activeSubMenu === cat.id;
@@ -1565,7 +1595,7 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
                           </span>
                           <div className="flex items-center gap-0.5" style={{ fontSize: "var(--text-body3)", fontFamily: "var(--font-family-base)", color: "var(--muted-foreground)" }}>
                             <MapPin size={10} className="flex-shrink-0" />
-                            <span className="truncate">{item.hideAddress ? getPrivacyLocation(item.id) : item.location.split(",")[0]}</span>
+                            <span className="truncate">{placeLabel(item.lat, item.lng) ?? (item.hideAddress ? getPrivacyLocation(item.id) : item.location.split(",")[0])}</span>
                           </div>
                         </div>
                         <button
@@ -1604,7 +1634,7 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
                   </span>
                   <span className="flex-shrink-0 hidden sm:flex items-center gap-0.5" style={{ fontSize: "var(--text-body3)", fontFamily: "var(--font-family-base)", color: "var(--text-muted)" }}>
                     <MapPin size={10} className="flex-shrink-0" aria-hidden="true" />
-                    {item.hideAddress ? getPrivacyLocation(item.id) : item.location.split(",")[0]}
+                    {placeLabel(item.lat, item.lng) ?? (item.hideAddress ? getPrivacyLocation(item.id) : item.location.split(",")[0])}
                   </span>
                   <span className="flex-shrink-0" style={{ fontSize: "var(--text-body3)", fontFamily: "var(--font-family-base)", color: "var(--text-muted)" }}>
                     {item.timeAgo}
@@ -1728,7 +1758,7 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
   const mapSection = (small = false) => (
     <div className={`relative overflow-hidden ${small ? "" : "flex-1"}`}
       style={{ width: "100%", height: "100%" }}>
-      <MapView
+      <MapComponent
         darkMode={darkMode}
         hideZoomControls
         zoomRef={zoomRef}
@@ -1740,6 +1770,9 @@ export function ListingsScrollPanel({ ids, viewTitle, onOpenDM, onRepost, darkMo
         panVerticalOffset={small ? mobilePanVerticalOffset : 0}
         searchAsMapMoves={searchAsMapMoves}
         routeLine={routeLine}
+        selectedPlaceIds={selectedPlaceIds}
+        showAreaOutlines
+        onPlaceClick={id => setSelectedPlaceIds(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id])}
         onMapBoundsChange={searchAsMapMoves ? handleMapBoundsChange : undefined}
         onPinSelect={id => {
           if (!id) {
