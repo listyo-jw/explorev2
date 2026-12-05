@@ -12,7 +12,7 @@ import { NEIGHBORHOODS, AREAS, MARKET_CIRCLE, combinedBounds, PLACE_BY_ID } from
 
 const GL_VERSION = "v3.9.4";
 const AUSTIN: [number, number] = [-97.7431, 30.2672]; // [lng, lat] — production market center
-const DEFAULT_ZOOM = 10.2;
+const DEFAULT_ZOOM = 12; // same starting zoom as the original Explore map
 const PRIVACY_RADIUS_M = 805;
 const TOKEN = (import.meta as any).env?.VITE_MAPBOX_TOKEN as string | undefined;
 
@@ -249,6 +249,25 @@ export function MapboxMapView(props: MapboxMapViewProps) {
       resetView: () => mapRef.current?.flyTo({ center: AUSTIN, zoom: DEFAULT_ZOOM }),
     };
   });
+
+  // ── Fixed markers carried over from the original map ──────────────────────
+  // APD HQ "safe exchange" pin and the demo current-location dot.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map) return;
+    const pin = "M26 60 C16 50 4 42 4 26 A22 22 0 1 1 48 26 C48 42 36 50 26 60Z";
+    const shield = "M26 12 L37 17 L37 26 C37 33 32 37.5 26 39.5 C20 37.5 15 33 15 26 L15 17Z";
+    const star = "M26 19.5 L27.7 23.8 L32.3 24 L28.7 26.9 L29.9 31.3 L26 28.8 L22.1 31.3 L23.3 26.9 L19.7 24 L24.3 23.8Z";
+    const police = document.createElement("div");
+    police.title = "Austin Police Dept — HQ";
+    police.innerHTML = `<svg width="52" height="64" viewBox="0 0 52 64" xmlns="http://www.w3.org/2000/svg" style="filter:drop-shadow(0 6px 16px rgba(29,78,216,0.55)) drop-shadow(0 2px 5px rgba(0,0,0,0.35));"><path d="${pin}" fill="#3b82f6" opacity="0.25" transform="scale(1.08) translate(-2,-2)"/><path d="${pin}" fill="#1d4ed8"/><ellipse cx="20" cy="20" rx="8" ry="6" fill="white" opacity="0.18"/><path d="${shield}" fill="white"/><path d="${star}" fill="#1d4ed8"/></svg>`;
+    const me = document.createElement("div");
+    me.innerHTML = `<div style="width:20px;height:20px;border-radius:50%;background:#3b82f6;border:3px solid white;box-shadow:0 0 0 1px rgba(59,130,246,0.3),0 2px 8px rgba(0,0,0,0.25)"></div>`;
+    const mapboxgl = (window as any).mapboxgl;
+    const m1 = new mapboxgl.Marker({ element: police, anchor: "bottom" }).setLngLat([-97.7311, 30.2692]).addTo(map);
+    const m2 = new mapboxgl.Marker({ element: me, anchor: "center" }).setLngLat([-97.7381, 30.2672]).addTo(map);
+    return () => { m1.remove(); m2.remove(); };
+  }, [ready]);
 
   // ── Pins (HTML markers) + privacy circles ─────────────────────────────────
   useEffect(() => {
