@@ -1,0 +1,29 @@
+/* Font imports managed by design system */
+/* Helvetica Neue is a system font - no import needed */
+
+body,
+html {
+  font-family: var(--font-family-base);
+}
+
+/* Ensure all interactive elements show a pointer cursor */
+button,
+a,
+[role="button"],
+[role="link"],
+label[for],
+select,
+summary {
+  cursor: pointer;
+}
+
+/* Override Leaflet's default cursor so it doesn't fight our grab/pointer styles */
+.leaflet-container {
+  font-family: var(--font-family-base);
+}
+.leaflet-grab {
+  cursor: grab;
+}
+.leaflet-grabbing {
+  cursor: grabbing;
+}

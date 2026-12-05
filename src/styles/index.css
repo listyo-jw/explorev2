@@ -1,0 +1,181 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* ── Transparent scrollbars ── */
+* {
+  scrollbar-width: none;
+  scrollbar-color: transparent transparent;
+}
+*::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+  display: none;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+  display: none;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 9999px;
+  display: none;
+}
+
+/* ── Slide in animation ── */
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ── Card padding utilities ── */
+.px-card {
+  padding-left: var(--card-padding);
+  padding-right: var(--card-padding);
+}
+
+.p-card {
+  padding: var(--card-padding);
+}
+
+.pt-card {
+  padding-top: var(--card-padding);
+}
+
+.pb-card {
+  padding-bottom: var(--card-padding);
+}
+
+.pl-card {
+  padding-left: var(--card-padding);
+}
+
+.pr-card {
+  padding-right: var(--card-padding);
+}
+
+/* ── Leaflet / Tailwind v4 compatibility fixes ── */
+/* Tailwind v4 preflight and design-system base rules can override Leaflet's  */
+/* touch-action and interaction settings. These rules restore correct behavior. */
+
+/* Core touch-action rules — must match what Leaflet adds dynamically.
+   Leaflet needs touch-action: none on the container so it can intercept
+   ALL touch events (pan + pinch-zoom) itself. Never override with pinch-zoom
+   here; that would hand pinch events back to the browser and break map drag. */
+.leaflet-container {
+  touch-action: none !important;
+  pointer-events: auto !important;
+  /* Prevent the design-system's * { outline } rule from creating an
+     invisible focus ring that could interfere with drag hit-testing. */
+  outline: none !important;
+}
+.leaflet-container.leaflet-touch-zoom {
+  touch-action: none !important;
+}
+.leaflet-container.leaflet-touch-drag {
+  touch-action: none !important;
+}
+.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom {
+  touch-action: none !important;
+}
+
+/* Prevent Tailwind's img reset (max-width: 100%) from breaking tile images */
+.leaflet-container img {
+  max-width: none !important;
+  max-height: none !important;
+  outline: none !important;
+}
+
+/* All panes and their children get auto pointer-events so Leaflet's
+   own hit-testing (which relies on bubbling to .leaflet-container) works.
+   Panes themselves stay pointer-events: none so the container is the
+   actual hit target — Leaflet attaches wheel/mousedown listeners there. */
+.leaflet-pane,
+.leaflet-tile-pane,
+.leaflet-shadow-pane,
+.leaflet-overlay-pane,
+.leaflet-marker-pane,
+.leaflet-tooltip-pane,
+.leaflet-popup-pane {
+  pointer-events: none;
+}
+.leaflet-overlay-pane svg,
+.leaflet-zoom-box,
+.leaflet-image-layer,
+.leaflet-layer {
+  pointer-events: visiblePainted;
+  pointer-events: auto;
+}
+.leaflet-marker-icon,
+.leaflet-marker-shadow,
+.leaflet-image-layer,
+.leaflet-pane > svg path {
+  pointer-events: visiblePainted;
+  pointer-events: auto;
+}
+
+/* Ensure the map-pane (which moves during panning) never blocks events */
+.leaflet-map-pane {
+  pointer-events: none !important;
+}
+
+/* Restore grab cursor for draggable map */
+.leaflet-grab {
+  cursor: grab;
+}
+.leaflet-crosshair,
+.leaflet-crosshair .leaflet-interactive {
+  cursor: crosshair;
+}
+.leaflet-dragging .leaflet-grab,
+.leaflet-dragging .leaflet-grab .leaflet-interactive,
+.leaflet-dragging .leaflet-marker-draggable {
+  cursor: move;
+  cursor: grabbing;
+}
+
+/* ── prefers-reduced-motion ── */
+/*
+ * Users who have enabled "Reduce motion" in their OS accessibility settings
+ * will get instant transitions instead of animated ones. This covers:
+ *  - CSS transitions and animations throughout the app
+ *  - The mobile sidebar slide-in (.animate-slideIn)
+ *  - The main-content push transform (sidebar open/close)
+ *  - Leaflet map pan/zoom animations
+ * JavaScript-driven animations (Motion/Framer) should check this too — the
+ * CSS override here handles all declarative animations.
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Sidebar slide-in */
+  .animate-slideIn {
+    animation: none !important;
+  }
+
+  /* Leaflet pan/zoom animations */
+  .leaflet-zoom-animated {
+    transition: none !important;
+  }
+  .leaflet-pan-anim,
+  .leaflet-zoom-anim .leaflet-zoom-animated {
+    transition: none !important;
+  }
+}

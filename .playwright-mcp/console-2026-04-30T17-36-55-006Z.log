@@ -1,0 +1,1849 @@
+[     203ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[     775ms] [WARNING] myPlexAccessToken is not in VolatileWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     775ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     776ms] [WARNING] experience is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     776ms] [WARNING] experience is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     776ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     776ms] [WARNING] users is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     776ms] [WARNING] clientID is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     776ms] [LOG] [appModelInitializer] Failed to read clientID from storage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     776ms] [LOG] [appModelInitializer] Generating new clientID [yf5d4vk1kyszxlsax5qz8hgh] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [WARNING] anonymousClientID is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [LOG] [appModelInitializer] Failed to read anonymousClientID from storage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [LOG] [appModelInitializer] Generating new anonymousClientID [un96thm0yahz4j5ctqrad883] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [WARNING] skipSignIn is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[     777ms] [LOG] [Player] com.apple.fps.1_0 is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [LOG] [Player] com.microsoft.playready is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [LOG] [Player] com.widevine.alpha is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     777ms] [WARNING] deviceSettings is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     778ms] [WARNING] users is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     778ms] [WARNING] myPlexAccessToken is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     778ms] [LOG] [UserManager] autoLogin false @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     779ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://127.0.0.1:32400/web/index.html#!/settings/server/a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4:0
+[     784ms] [LOG] [Sources] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     784ms] [LOG] [Sources] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     784ms] [LOG] [Servers] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     787ms] [LOG] [Servers] Initialize server without token, [Bundled], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     789ms] [LOG] [Servers] Initialize server without token, [Loopback], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     790ms] [LOG] [Servers] Waiting for initial servers = [Bundled], [Loopback], plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     790ms] [LOG] [Primary Server] Waiting to set the primary server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     790ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     791ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     791ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     791ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     791ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     791ms] [LOG] [Servers] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     792ms] [WARNING] sessionstats is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     885ms] [LOG] [Connections] Testing connection for [Bundled] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     886ms] [LOG] [Connections] Testing legacy connection for [Bundled] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     887ms] [LOG] [Connections] Testing connection for [Loopback] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     887ms] [LOG] [Connections] Testing legacy connection for [Loopback] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     887ms] [LOG] [Connections] Testing connection for plex.tv at https://clients.plex.tv/monitoring/health @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     902ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[     902ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[     902ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[     902ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     902ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     902ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     903ms] [LOG] [Identity] Requesting the machine identifier of [Bundled] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     903ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[     903ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     903ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     903ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     904ms] [LOG] [Identity] Requesting the machine identifier of [Loopback] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     951ms] [LOG] [Identity] Machine identifier found for [Bundled]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[     951ms] [LOG] [Identity] Machine identifier found for [Loopback]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1078ms] [LOG] [Connections] plex.tv connected at https://clients.plex.tv/monitoring/health @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1078ms] [INFO] [Connections] Active connection to plex.tv is https://clients.plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1078ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1079ms] [WARNING] myPlexAccessToken is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1079ms] [LOG] [User] Not attempting to create an anonymous token. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1079ms] [LOG] [User] tokenPromise failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1080ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1081ms] [WARNING] [Connections] All connections to [Bundled] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1081ms] [LOG] [Servers] Waiting for initial servers = [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1082ms] [WARNING] [Identity] [Loopback] and [Bundled] (cached) collide @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1082ms] [LOG] [Identity] Merging [Loopback] into [Bundled] (cached) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1082ms] [WARNING] [Servers] [Loopback] was removed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1083ms] [LOG] [Connections] Aborting all pending connection tests for [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1083ms] [LOG] [Commands] Executing abortServerConnectionTest @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1083ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1083ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1083ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1083ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1083ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1084ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1084ms] [WARNING] [Connections] All connections to [Loopback] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1084ms] [WARNING] [Servers] Failed to request resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    1084ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[    2150ms] [WARNING] [Parser] Unable to parse JSON: "undefined" is not valid JSON (no response) @ https://app.plex.tv/auth-form/js/main-792-96c64949ad682a5a2893-plex-4.153.2-bc1efdc.js:0
+[    2151ms] [INFO] [Auth] Metrics context {
+  "device": {
+    "product": "Plex Web",
+    "version": "4.147.1",
+    "platform": "Chrome",
+    "platformVersion": "147.0",
+    "device": "OSX",
+    "model": "bundled",
+    "screenResolution": "1337x1119,3440x1440",
+    "layout": "desktop",
+    "protocol": "http-loopback"
+  }
+} @ https://app.plex.tv/auth-form/js/main-792-96c64949ad682a5a2893-plex-4.153.2-bc1efdc.js:0
+[    2154ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[    2163ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://app.plex.tv/auth/#!?clientID=yf5d4vk1kyszxlsax5qz8hgh&context%5Bdevice%5D%5Bproduct%5D=Plex%20Web&context%5Bdevice%5D%5Bversion%5D=4.147.1&context%5Bdevice%5D%5Bplatform%5D=Chrome&context%5Bdevice%5D%5BplatformVersion%5D=147.0&context%5Bdevice%5D%5Bdevice%5D=OSX&context%5Bdevice%5D%5Bmodel%5D=bundled&context%5Bdevice%5D%5BscreenResolution%5D=1337x1119%2C3440x1440&context%5Bdevice%5D%5Blayout%5D=desktop&context%5Bdevice%5D%5Bprotocol%5D=http-loopback&forwardUrl=http%3A%2F%2F127.0.0.1%3A32400%2Fweb%2Findex.html%23%21%2Flogin%3FredirectUrl%3D%252Fsettings%252Fserver%252Fa502ee4ff55fdf1a0fdd08eff5ccefba47b337d4%252Fsettings%252Fgeneral%26pinID%3D298329285&code=qbwpoucf22398qza6zexvwl5w&language=en:0
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://clients.plex.tv/api/v2/users/signin?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Device=OSX&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440:0
+[    2302ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[    2302ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[    2578ms] [INFO] Loading the script 'https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.cX2zh7FsMoc.2018.O/am=BBA4/d=1/rs=AOaEmlFQaRfhLodXlaDbhpCmOw5twMK1hg/m=base' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval' blob: data:". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken. @ https://accounts.google.com/o/oauth2/iframe#origin=https%3A%2F%2Fapp.plex.tv&rpcToken=377446071.01513135&clearCache=1&supportBlocked3PCookies=1:0
+[    2632ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://accounts.google.com/_/IdpIFrameHttp/cspreport/fine-allowlist:0
+[    2715ms] [WARNING] Your client application uses libraries for user authentication or authorization that are deprecated. See the [Migration Guide](https://developers.google.com/identity/gsi/web/guides/gis-migration) for more information. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[   76421ms] [ERROR] Prompt dismissed. API exponential cool down not triggered. @ https://app.plex.tv/auth-form/#!?clientID=yf5d4vk1kyszxlsax5qz8hgh&context%5Bdevice%5D%5Bproduct%5D=Plex%20Web&context%5Bdevice%5D%5Bversion%5D=4.147.1&context%5Bdevice%5D%5Bplatform%5D=Chrome&context%5Bdevice%5D%5BplatformVersion%5D=147.0&context%5Bdevice%5D%5Bdevice%5D=OSX&context%5Bdevice%5D%5Bmodel%5D=bundled&context%5Bdevice%5D%5BscreenResolution%5D=1337x1119%2C3440x1440&context%5Bdevice%5D%5Blayout%5D=desktop&context%5Bdevice%5D%5Bprotocol%5D=http-loopback&forwardUrl=http%3A%2F%2F127.0.0.1%3A32400%2Fweb%2Findex.html%23%21%2Flogin%3FredirectUrl%3D%252Fsettings%252Fserver%252Fa502ee4ff55fdf1a0fdd08eff5ccefba47b337d4%252Fsettings%252Fgeneral%26pinID%3D298329285&code=qbwpoucf22398qza6zexvwl5w&language=en&externalFederatedAuthCompleteUrl=https%3A%2F%2Fapp.plex.tv%2Fauth%2F%23%21%3FclientID%3Dyf5d4vk1kyszxlsax5qz8hgh%26context%255Bdevice%255D%255Bproduct%255D%3DPlex%2520Web%26context%255Bdevice%255D%255Bversion%255D%3D4.147.1%26context%255Bdevice%255D%255Bplatform%255D%3DChrome%26context%255Bdevice%255D%255BplatformVersion%255D%3D147.0%26context%255Bdevice%255D%255Bdevice%255D%3DOSX%26context%255Bdevice%255D%255Bmodel%255D%3Dbundled%26context%255Bdevice%255D%255BscreenResolution%255D%3D1337x1119%252C3440x1440%26context%255Bdevice%255D%255Blayout%255D%3Ddesktop%26context%255Bdevice%255D%255Bprotocol%255D%3Dhttp-loopback%26forwardUrl%3Dhttp%253A%252F%252F127.0.0.1%253A32400%252Fweb%252Findex.html%2523%2521%252Flogin%253FredirectUrl%253D%25252Fsettings%25252Fserver%25252Fa502ee4ff55fdf1a0fdd08eff5ccefba47b337d4%25252Fsettings%25252Fgeneral%2526pinID%253D298329285%26code%3Dqbwpoucf22398qza6zexvwl5w%26language%3Den:0
+[  595599ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  595991ms] [LOG] [auth-host] received message {
+  "type": "SET_VALUE_ON_WINDOW",
+  "name": "PLEX_USER_UUID",
+  "value": "90107efc0cc7d177"
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  595991ms] [LOG] [auth-host] received message {
+  "type": "SET_VALUE_ON_WINDOW",
+  "name": "PLEX_HAS_CJ_COOKIE",
+  "value": false
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  595991ms] [LOG] [auth-host] received message {
+  "type": "PUSH_GOOGLE_TAG_MANAGER_DATA",
+  "data": {
+    "event": "SignInSuccess"
+  }
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  595996ms] [LOG] [auth-host] received message {
+  "type": "AUTH_COMPLETE",
+  "response": {
+    "id": 566481240,
+    "uuid": "90107efc0cc7d177",
+    "username": "jasonwade242",
+    "title": "jasonwade242",
+    "email": "REDACTED",
+    "friendlyName": "",
+    "locale": null,
+    "confirmed": true,
+    "joinedAt": 1752851750,
+    "emailOnlyAuth": false,
+    "hasPassword": false,
+    "protected": false,
+    "thumb": "https://plex.tv/users/90107efc0cc7d177/avatar?c=1777571210",
+    "authToken": "REDACTED",
+    "mailingListStatus": "active",
+    "mailingListActive": true,
+    "scrobbleTypes": "",
+    "subscription": {
+      "active": false,
+      "subscribedAt": null,
+      "status": "Inactive",
+      "paymentService": null,
+      "plan": null,
+      "features": [
+        "guided-upgrade",
+        "increase-password-complexity",
+        "upgrade-3ds2",
+        "enable-create-payment-account-age-check",
+        "ad-countdown-timer",
+        "adaptive_bitrate",
+        "amazon-loop-debug",
+        "Android - Dolby Vision",
+        "Android - PiP",
+        "avod-ad-analysis",
+        "avod-new-media",
+        "blacklist_get_signin",
+        "CU Sunset",
+        "client-radio-stations",
+        "cloudflare-turnstile-required",
+        "comments_and_replies_push_notifications",
+        "friend_request_push_notifications",
+        "community_friends_and_followers_new_followers_push",
+        "community_access_plex_tv",
+        "community_friends_group_notifications",
+        "companions_sonos",
+        "custom-home-removal",
+        "disable-facebook-auth",
+        "disable_home_user_friendships",
+        "disable_sharing_friendships",
+        "drm_support",
+        "le_isrg_root_x1",
+        "enable-create-payment-methods",
+        "federated-auth",
+        "home",
+        "HRK_enable_EUR",
+        "ios14-privacy-banner",
+        "iterable-notification-tokens",
+        "keep-payment-method",
+        "kevin-bacon",
+        "lets_encrypt",
+        "lightning-dvr-pivot",
+        "livetv",
+        "live-tv-support-incomplete-segments",
+        "tuner-sharing",
+        "metadata_search",
+        "vod_cloudflare",
+        "new_plex_pass_prices",
+        "news-provider-sunset-modal",
+        "photos-favorites",
+        "photos-metadata-edition",
+        "pms_health",
+        "rate-limit-client-token",
+        "reactions_push_notifications_settings",
+        "shared_server_notification",
+        "shared_source_notification",
+        "redirect-subscription-to-account-page",
+        "rwp-intro-price-copy",
+        "scrobbling-service-plex-tv",
+        "collections",
+        "radio",
+        "exclude restrictions",
+        "signin_with_apple",
+        "spring_serve_ad_provider",
+        "transcoder_cache",
+        "TREBLE-show-features",
+        "two-factor-authentication",
+        "unsupportedtuners",
+        "plexpass_from_billing_context",
+        "vod-schema",
+        "watch-together-invite",
+        "web_server_dashboard"
+      ]
+    },
+    "restricted": false,
+    "anonymous": false,
+    "home": false,
+    "guest": false,
+    "homeSize": 1,
+    "homeAdmin": false,
+    "maxHomeSize": 15,
+    "rememberExpiresAt": 1778780810,
+    "profile": {
+      "autoSelectAudio": true,
+      "defaultAudioAccessibility": 0,
+      "defaultAudioLanguage": null,
+      "defaultAudioLanguages": null,
+      "defaultSubtitleLanguage": null,
+      "defaultSubtitleLanguages": null,
+      "autoSelectSubtitle": 1,
+      "defaultSubtitleAccessibility": 0,
+      "defaultSubtitleForced": 0,
+      "watchedIndicator": 1,
+      "mediaReviewsVisibility": 0,
+      "mediaReviewsLanguages": null,
+      "mediaPostsVisibility": true
+    },
+    "entitlements": [],
+    "created": false,
+    "subscriptions": [],
+    "pastSubscriptions": [],
+    "trials": [],
+    "services": [
+      {
+        "identifier": "epg",
+        "endpoint": "https://epg.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-staging",
+        "endpoint": "https://epg-staging.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-dev",
+        "endpoint": "https://epg-dev.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq",
+        "endpoint": "https://c4412416.ipg.web.cddbp.net/webapi/xml/1.0/",
+        "token": "6iUU7VrBzA/Hz5nsS9o65Yz77qvh63pYmUN+TaVHeonhsQWlzYGcsik1opEU3toj",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq-channel-icons",
+        "endpoint": "http://akamai-b.cdn.cddbp.net/cds/2.0/image",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community",
+        "endpoint": "https://community.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata",
+        "endpoint": "https://metadata.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-dev",
+        "endpoint": "https://metadata-dev.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-provider",
+        "endpoint": "https://mpm.plex.tv/",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tmsapi",
+        "endpoint": "https://tmsapi.plex.tv/v1.1/",
+        "token": "a0VC3zjGN7FmzvlZKIuRRUjLCRoQkgY2jwJsLgi8+OQ=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "subtitles-search",
+        "endpoint": "https://metadata.provider.plex.tv/library/streams/matches",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "acoustid",
+        "endpoint": "https://acoustid.plex.tv/",
+        "token": "XxQtK3u05uaxTaZ6Y6jcrw==",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "X46ofmSoyOTWjBU4oEx0Rb0ATQjYW31IgFeXw3+/n5hMfGoF7PLEMPrLT9v/zqV1",
+        "secret": "H8q1AfgeOcf8+wx2ODos1mLBkmsSE4PMCJkkdx27xNwpzzKVV3up6gZJb+teyIOw",
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind-search",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "4HRR+YgScsy+71q8J31KgROAuPkWvsus8XQuVFjYUiTjw5f+LesQ8MAgEcjnuYxW",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tvdb",
+        "endpoint": "https://api4.thetvdb.com/",
+        "token": "CFlmhH676IvrFij0l4BR1YNRtyHjz+9EAH+GU5ZgncfJ3ufdmzWK/3giK1Ovei7u",
+        "secret": null,
+        "status": "online"
+      }
+    ],
+    "adsConsent": null,
+    "adsConsentSetAt": null,
+    "adsConsentReminderAt": null,
+    "experimentalFeatures": false,
+    "twoFactorEnabled": false,
+    "backupCodesCreated": false,
+    "attributionPartner": null
+  }
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  596256ms] [LOG] [auth-host] received message {
+  "type": "AUTH_COMPLETE",
+  "response": {
+    "id": 566481240,
+    "uuid": "90107efc0cc7d177",
+    "username": "jasonwade242",
+    "title": "jasonwade242",
+    "email": "REDACTED",
+    "friendlyName": "",
+    "locale": null,
+    "confirmed": true,
+    "joinedAt": 1752851750,
+    "emailOnlyAuth": false,
+    "hasPassword": false,
+    "protected": false,
+    "thumb": "https://plex.tv/users/90107efc0cc7d177/avatar?c=1777571210",
+    "authToken": "REDACTED",
+    "mailingListStatus": "active",
+    "mailingListActive": true,
+    "scrobbleTypes": "",
+    "subscription": {
+      "active": false,
+      "subscribedAt": null,
+      "status": "Inactive",
+      "paymentService": null,
+      "plan": null,
+      "features": [
+        "guided-upgrade",
+        "increase-password-complexity",
+        "upgrade-3ds2",
+        "enable-create-payment-account-age-check",
+        "ad-countdown-timer",
+        "adaptive_bitrate",
+        "amazon-loop-debug",
+        "Android - Dolby Vision",
+        "Android - PiP",
+        "avod-ad-analysis",
+        "avod-new-media",
+        "blacklist_get_signin",
+        "CU Sunset",
+        "client-radio-stations",
+        "cloudflare-turnstile-required",
+        "comments_and_replies_push_notifications",
+        "friend_request_push_notifications",
+        "community_friends_and_followers_new_followers_push",
+        "community_access_plex_tv",
+        "community_friends_group_notifications",
+        "companions_sonos",
+        "custom-home-removal",
+        "disable-facebook-auth",
+        "disable_home_user_friendships",
+        "disable_sharing_friendships",
+        "drm_support",
+        "le_isrg_root_x1",
+        "enable-create-payment-methods",
+        "federated-auth",
+        "home",
+        "HRK_enable_EUR",
+        "ios14-privacy-banner",
+        "iterable-notification-tokens",
+        "keep-payment-method",
+        "kevin-bacon",
+        "lets_encrypt",
+        "lightning-dvr-pivot",
+        "livetv",
+        "live-tv-support-incomplete-segments",
+        "tuner-sharing",
+        "metadata_search",
+        "vod_cloudflare",
+        "new_plex_pass_prices",
+        "news-provider-sunset-modal",
+        "photos-favorites",
+        "photos-metadata-edition",
+        "pms_health",
+        "rate-limit-client-token",
+        "reactions_push_notifications_settings",
+        "shared_server_notification",
+        "shared_source_notification",
+        "redirect-subscription-to-account-page",
+        "rwp-intro-price-copy",
+        "scrobbling-service-plex-tv",
+        "collections",
+        "radio",
+        "exclude restrictions",
+        "signin_with_apple",
+        "spring_serve_ad_provider",
+        "transcoder_cache",
+        "TREBLE-show-features",
+        "two-factor-authentication",
+        "unsupportedtuners",
+        "plexpass_from_billing_context",
+        "vod-schema",
+        "watch-together-invite",
+        "web_server_dashboard"
+      ]
+    },
+    "restricted": false,
+    "anonymous": false,
+    "home": false,
+    "guest": false,
+    "homeSize": 1,
+    "homeAdmin": false,
+    "maxHomeSize": 15,
+    "rememberExpiresAt": 1778780810,
+    "profile": {
+      "autoSelectAudio": true,
+      "defaultAudioAccessibility": 0,
+      "defaultAudioLanguage": null,
+      "defaultAudioLanguages": null,
+      "defaultSubtitleLanguage": null,
+      "defaultSubtitleLanguages": null,
+      "autoSelectSubtitle": 1,
+      "defaultSubtitleAccessibility": 0,
+      "defaultSubtitleForced": 0,
+      "watchedIndicator": 1,
+      "mediaReviewsVisibility": 0,
+      "mediaReviewsLanguages": null,
+      "mediaPostsVisibility": true
+    },
+    "entitlements": [],
+    "created": false,
+    "subscriptions": [],
+    "pastSubscriptions": [],
+    "trials": [],
+    "services": [
+      {
+        "identifier": "epg",
+        "endpoint": "https://epg.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-staging",
+        "endpoint": "https://epg-staging.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-dev",
+        "endpoint": "https://epg-dev.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq",
+        "endpoint": "https://c4412416.ipg.web.cddbp.net/webapi/xml/1.0/",
+        "token": "6iUU7VrBzA/Hz5nsS9o65Yz77qvh63pYmUN+TaVHeonhsQWlzYGcsik1opEU3toj",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq-channel-icons",
+        "endpoint": "http://akamai-b.cdn.cddbp.net/cds/2.0/image",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community",
+        "endpoint": "https://community.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata",
+        "endpoint": "https://metadata.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-dev",
+        "endpoint": "https://metadata-dev.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-provider",
+        "endpoint": "https://mpm.plex.tv/",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tmsapi",
+        "endpoint": "https://tmsapi.plex.tv/v1.1/",
+        "token": "a0VC3zjGN7FmzvlZKIuRRUjLCRoQkgY2jwJsLgi8+OQ=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "subtitles-search",
+        "endpoint": "https://metadata.provider.plex.tv/library/streams/matches",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "acoustid",
+        "endpoint": "https://acoustid.plex.tv/",
+        "token": "XxQtK3u05uaxTaZ6Y6jcrw==",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "X46ofmSoyOTWjBU4oEx0Rb0ATQjYW31IgFeXw3+/n5hMfGoF7PLEMPrLT9v/zqV1",
+        "secret": "H8q1AfgeOcf8+wx2ODos1mLBkmsSE4PMCJkkdx27xNwpzzKVV3up6gZJb+teyIOw",
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind-search",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "4HRR+YgScsy+71q8J31KgROAuPkWvsus8XQuVFjYUiTjw5f+LesQ8MAgEcjnuYxW",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tvdb",
+        "endpoint": "https://api4.thetvdb.com/",
+        "token": "CFlmhH676IvrFij0l4BR1YNRtyHjz+9EAH+GU5ZgncfJ3ufdmzWK/3giK1Ovei7u",
+        "secret": null,
+        "status": "online"
+      }
+    ],
+    "adsConsent": null,
+    "adsConsentSetAt": null,
+    "adsConsentReminderAt": null,
+    "experimentalFeatures": false,
+    "twoFactorEnabled": false,
+    "backupCodesCreated": false,
+    "attributionPartner": null
+  }
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  596758ms] [LOG] [auth-form:finalize] forwarding to http://127.0.0.1:32400/web/index.html#!/login?redirectUrl=%2Fsettings%2Fserver%2Fa502ee4ff55fdf1a0fdd08eff5ccefba47b337d4%2Fsettings%2Fgeneral&pinID=298329285 @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  597053ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[  597060ms] [WARNING] myPlexAccessToken is not in VolatileWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597061ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597061ms] [WARNING] experience is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597061ms] [WARNING] experience is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597061ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597061ms] [WARNING] users is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597061ms] [WARNING] skipSignIn is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[  597062ms] [LOG] [Player] com.apple.fps.1_0 is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [LOG] [Player] com.microsoft.playready is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [LOG] [Player] com.widevine.alpha is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [WARNING] deviceSettings is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [WARNING] users is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [WARNING] myPlexAccessToken is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597062ms] [LOG] [UserManager] autoLogin false @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597067ms] [LOG] [Sources] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597067ms] [LOG] [Sources] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597068ms] [LOG] [Servers] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597071ms] [LOG] [Servers] Initialize server without token, [Bundled], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597072ms] [LOG] [Servers] Initialize server without token, [Loopback], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597072ms] [LOG] [Servers] Waiting for initial servers = [Bundled], [Loopback], plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597073ms] [LOG] [Primary Server] Waiting to set the primary server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597073ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597073ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597073ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597073ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597073ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597073ms] [LOG] [Servers] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597124ms] [LOG] [Connections] Testing connection for [Bundled] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597125ms] [LOG] [Connections] Testing legacy connection for [Bundled] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597126ms] [LOG] [Connections] Testing connection for [Loopback] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597126ms] [LOG] [Connections] Testing legacy connection for [Loopback] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597127ms] [LOG] [Connections] Testing connection for plex.tv at https://clients.plex.tv/monitoring/health @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597127ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  597127ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  597129ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597129ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597130ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597130ms] [LOG] [Identity] Requesting the machine identifier of [Bundled] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597130ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  597130ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  597130ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597130ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597131ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597131ms] [LOG] [Identity] Requesting the machine identifier of [Loopback] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597132ms] [LOG] [Identity] Machine identifier found for [Bundled]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597133ms] [LOG] [Identity] Machine identifier found for [Loopback]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597188ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://127.0.0.1:32400/web/index.html#!/login?redirectUrl=%2Fsettings%2Fserver%2Fa502ee4ff55fdf1a0fdd08eff5ccefba47b337d4%2Fsettings%2Fgeneral:0
+[  597266ms] [LOG] [Connections] plex.tv connected at https://clients.plex.tv/monitoring/health @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597267ms] [INFO] [Connections] Active connection to plex.tv is https://clients.plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597267ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597267ms] [WARNING] myPlexAccessToken is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597267ms] [LOG] [User] Not attempting to create an anonymous token. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597267ms] [LOG] [User] tokenPromise failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597269ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597269ms] [WARNING] [Connections] All connections to [Bundled] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597269ms] [LOG] [Servers] Waiting for initial servers = [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597270ms] [WARNING] [Identity] [Loopback] and [Bundled] (cached) collide @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597270ms] [LOG] [Identity] Merging [Loopback] into [Bundled] (cached) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597271ms] [WARNING] [Servers] [Loopback] was removed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597271ms] [LOG] [Connections] Aborting all pending connection tests for [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597271ms] [LOG] [Commands] Executing abortServerConnectionTest @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597271ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597271ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597271ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597272ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597272ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597272ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597272ms] [WARNING] [Connections] All connections to [Loopback] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597272ms] [WARNING] [Servers] Failed to request resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597272ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597704ms] [LOG] [Servers] Finding resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597705ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597708ms] [LOG] [Servers] Waiting for additional resources from plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597710ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/566481240/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597731ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597733ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597735ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597736ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597737ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597742ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597742ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597743ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597743ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597777ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597778ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597778ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597778ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597821ms] [LOG] [Servers] Found 0 resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597821ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597821ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597821ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597959ms] [LOG] [Connections] Retrying server events connection for [Bundled] in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597960ms] [INFO] [Primary Server] [Bundled] is now the primary server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  597967ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  598378ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/566481240/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  599269ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  599276ms] [WARNING] Sending POST request with Content-Type "application/json". This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  599961ms] [LOG] [Connections] Retrying server events connection for [Bundled] in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  601492ms] [WARNING] Sending POST request with Content-Type "application/json". This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  603962ms] [LOG] [Connections] Retrying server events connection for [Bundled] in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  605493ms] [LOG] [MediaElement] Creating new media element. type: audio @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  605507ms] [LOG] [MediaElement] Releasing media element to pool. type: audio @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  609964ms] [LOG] [Connections] Retrying server events connection for [Bundled] in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  617966ms] [LOG] [Connections] Retrying server events connection for [Bundled] in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  618846ms] [LOG] [Commands] Executing switchUser @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  618847ms] [LOG] [Commands] Executing authenticateWithServer @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619217ms] [LOG] [Commands] Executing resetUser @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619225ms] [WARNING] [Servers] Failed to request resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619225ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619226ms] [LOG] [CloudServerEventManager] Closing server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/566481240/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619227ms] [LOG] [Watch Together] stopped rooms client @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619227ms] [LOG] [Servers] Clearing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619231ms] [LOG] [Servers] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619234ms] [LOG] [Servers] Initialize server without token, [Bundled], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619235ms] [LOG] [Servers] Initialize server without token, [Loopback], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619236ms] [LOG] [Servers] Waiting for initial servers = [Bundled], [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619236ms] [LOG] [Primary Server] Waiting to set the primary server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619237ms] [LOG] [Primary Server] Waiting for the last primary server, a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4, to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619237ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619237ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619237ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619237ms] [LOG] [Servers] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619239ms] [WARNING] [Settings] Overwriting dismissedWhatsNewFeatures with local value. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619239ms] [LOG] [Servers] Finding resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619240ms] [LOG] [Servers] Waiting for initial servers = [Bundled], [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619241ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/566481240/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619254ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619255ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619256ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619257ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619258ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619260ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619261ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619261ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619262ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619262ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619263ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619263ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619263ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619288ms] [LOG] [Connections] Testing connection for [Bundled] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619288ms] [LOG] [Connections] Testing legacy connection for [Bundled] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619288ms] [LOG] [Connections] Testing connection for [Loopback] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619289ms] [LOG] [Connections] Testing legacy connection for [Loopback] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619289ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  619289ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  619289ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619289ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619290ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619290ms] [LOG] [Identity] Requesting the machine identifier of [Bundled] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619290ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  619290ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  619290ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619290ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619291ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619291ms] [LOG] [Identity] Requesting the machine identifier of [Loopback] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619291ms] [LOG] [Identity] Machine identifier found for [Bundled]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619292ms] [LOG] [Servers] Populate any server chose plex.tv where servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619293ms] [LOG] [Identity] Machine identifier found for [Loopback]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619293ms] [LOG] [Servers] Populate any server chose plex.tv where servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619357ms] [LOG] [Servers] Found 0 resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619358ms] [LOG] [Servers] Waiting for initial servers = [Bundled], [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619358ms] [WARNING] [Connections] All connections to [Bundled] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619359ms] [LOG] [Servers] Waiting for initial servers = [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619359ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619359ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619359ms] [WARNING] [Identity] [Loopback] and [Bundled] (cached) collide @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619359ms] [LOG] [Identity] Merging [Loopback] into [Bundled] (cached) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [WARNING] [Servers] [Loopback] was removed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [LOG] [Connections] Aborting all pending connection tests for [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [LOG] [Commands] Executing abortServerConnectionTest @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [LOG] [Primary Server] Waiting for the last primary server, a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4, to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619360ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619361ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619361ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619361ms] [WARNING] [Connections] All connections to [Loopback] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619482ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  619648ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/566481240/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  621361ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  627967ms] [LOG] [Connections] Retrying server events connection for [Bundled] in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632790ms] [LOG] [Commands] Executing signOut @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632791ms] [LOG] [Commands] Executing resetUser @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632796ms] [WARNING] [Servers] Failed to request resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632796ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632797ms] [LOG] [CloudServerEventManager] Closing server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/566481240/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632797ms] [LOG] [Watch Together] stopped rooms client @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632798ms] [LOG] [Servers] Clearing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632799ms] [LOG] [Servers] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632801ms] [LOG] [Servers] Initialize server without token, [Bundled], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632803ms] [LOG] [Servers] Initialize server without token, [Loopback], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632803ms] [LOG] [Servers] Waiting for initial servers = [Bundled], [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632803ms] [LOG] [Primary Server] Waiting to set the primary server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632803ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632804ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632804ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632804ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632804ms] [LOG] [Servers] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632855ms] [LOG] [Connections] Testing connection for [Bundled] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632855ms] [LOG] [Connections] Testing legacy connection for [Bundled] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632856ms] [LOG] [Connections] Testing connection for [Loopback] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632856ms] [LOG] [Connections] Testing legacy connection for [Loopback] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632857ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  632857ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  632857ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632857ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632858ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632858ms] [LOG] [Identity] Requesting the machine identifier of [Bundled] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632858ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  632858ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  632858ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632859ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632859ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632859ms] [LOG] [Identity] Requesting the machine identifier of [Loopback] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632859ms] [LOG] [Identity] Machine identifier found for [Bundled]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632860ms] [WARNING] [Connections] All connections to [Bundled] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632860ms] [LOG] [Servers] Waiting for initial servers = [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632860ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [LOG] [Identity] Machine identifier found for [Loopback]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [WARNING] [Identity] [Loopback] and [Bundled] (cached) collide @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [LOG] [Identity] Merging [Loopback] into [Bundled] (cached) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [WARNING] [Servers] [Loopback] was removed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [LOG] [Connections] Aborting all pending connection tests for [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [LOG] [Commands] Executing abortServerConnectionTest @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632861ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632862ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632862ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632862ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632862ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  632862ms] [WARNING] [Connections] All connections to [Loopback] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  633049ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  633165ms] [WARNING] [Parser] Unable to parse JSON: "undefined" is not valid JSON (no response) @ https://app.plex.tv/auth-form/js/main-792-96c64949ad682a5a2893-plex-4.153.2-bc1efdc.js:0
+[  633166ms] [INFO] [Auth] Metrics context {
+  "device": {
+    "product": "Plex Web",
+    "version": "4.147.1",
+    "platform": "Chrome",
+    "platformVersion": "147.0",
+    "device": "OSX",
+    "model": "bundled",
+    "screenResolution": "1337x1119,3440x1440",
+    "layout": "desktop",
+    "protocol": "http-loopback"
+  }
+} @ https://app.plex.tv/auth-form/js/main-792-96c64949ad682a5a2893-plex-4.153.2-bc1efdc.js:0
+[  633169ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  633176ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://app.plex.tv/auth/#!?clientID=yf5d4vk1kyszxlsax5qz8hgh&context%5Bdevice%5D%5Bproduct%5D=Plex%20Web&context%5Bdevice%5D%5Bversion%5D=4.147.1&context%5Bdevice%5D%5Bplatform%5D=Chrome&context%5Bdevice%5D%5BplatformVersion%5D=147.0&context%5Bdevice%5D%5Bdevice%5D=OSX&context%5Bdevice%5D%5Bmodel%5D=bundled&context%5Bdevice%5D%5BscreenResolution%5D=1337x1119%2C3440x1440&context%5Bdevice%5D%5Blayout%5D=desktop&context%5Bdevice%5D%5Bprotocol%5D=http-loopback&forwardUrl=http%3A%2F%2F127.0.0.1%3A32400%2Fweb%2Findex.html%23%21%2Flogin%3FpinID%3D1774103351&code=8lgnyfnczfxrj94d71ulymwsi&language=en:0
+[  633464ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  633465ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  637143ms] [INFO] Loading the script 'https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.cX2zh7FsMoc.2018.O/am=BBA4/d=1/rs=AOaEmlFQaRfhLodXlaDbhpCmOw5twMK1hg/m=base' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval' blob: data:". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken. @ https://accounts.google.com/o/oauth2/iframe#origin=https%3A%2F%2Fapp.plex.tv&rpcToken=913955961.5582931&supportBlocked3PCookies=1:0
+[  637158ms] [WARNING] Your client application uses libraries for user authentication or authorization that are deprecated. See the [Migration Guide](https://developers.google.com/identity/gsi/web/guides/gis-migration) for more information. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  637195ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://accounts.google.com/_/IdpIFrameHttp/cspreport/fine-allowlist:0
+[  687508ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  688514ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://clients.plex.tv/api/v2/users/signin?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Device=OSX&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440:0
+[  773295ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  774307ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://clients.plex.tv/api/v2/users/signin?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Device=OSX&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440:0
+[  780276ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  795999ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  797286ms] [LOG] [auth-host] received message {
+  "type": "SET_VALUE_ON_WINDOW",
+  "name": "PLEX_USER_UUID",
+  "value": "2799ef1ddea6e89b"
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  797286ms] [LOG] [auth-host] received message {
+  "type": "SET_VALUE_ON_WINDOW",
+  "name": "PLEX_HAS_CJ_COOKIE",
+  "value": false
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  797287ms] [LOG] [auth-host] received message {
+  "type": "PUSH_GOOGLE_TAG_MANAGER_DATA",
+  "data": {
+    "event": "SignInSuccess"
+  }
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  797291ms] [LOG] [auth-host] received message {
+  "type": "AUTH_COMPLETE",
+  "response": {
+    "id": 12269757,
+    "uuid": "2799ef1ddea6e89b",
+    "username": "outragiac",
+    "title": "outragiac",
+    "email": "REDACTED",
+    "friendlyName": "",
+    "locale": null,
+    "confirmed": true,
+    "joinedAt": 1485235288,
+    "emailOnlyAuth": false,
+    "hasPassword": true,
+    "protected": false,
+    "thumb": "https://plex.tv/users/2799ef1ddea6e89b/avatar?c=1777571412",
+    "authToken": "REDACTED",
+    "mailingListStatus": "unsubscribed",
+    "mailingListActive": false,
+    "scrobbleTypes": "",
+    "country": "US",
+    "subscription": {
+      "active": false,
+      "subscribedAt": null,
+      "status": "Inactive",
+      "paymentService": null,
+      "plan": null,
+      "features": [
+        "guided-upgrade",
+        "increase-password-complexity",
+        "upgrade-3ds2",
+        "enable-create-payment-account-age-check",
+        "ad-countdown-timer",
+        "adaptive_bitrate",
+        "amazon-loop-debug",
+        "Android - Dolby Vision",
+        "Android - PiP",
+        "avod-ad-analysis",
+        "avod-new-media",
+        "blacklist_get_signin",
+        "CU Sunset",
+        "client-radio-stations",
+        "cloudflare-turnstile-required",
+        "comments_and_replies_push_notifications",
+        "friend_request_push_notifications",
+        "community_friends_and_followers_new_followers_push",
+        "community_access_plex_tv",
+        "community_friends_group_notifications",
+        "companions_sonos",
+        "custom-home-removal",
+        "disable-facebook-auth",
+        "disable_home_user_friendships",
+        "disable_sharing_friendships",
+        "drm_support",
+        "le_isrg_root_x1",
+        "enable-create-payment-methods",
+        "federated-auth",
+        "global-continue-watching",
+        "home",
+        "HRK_enable_EUR",
+        "ios14-privacy-banner",
+        "iterable-notification-tokens",
+        "keep-payment-method",
+        "kevin-bacon",
+        "lets_encrypt",
+        "lightning-dvr-pivot",
+        "livetv",
+        "live-tv-support-incomplete-segments",
+        "tuner-sharing",
+        "metadata_search",
+        "vod_cloudflare",
+        "new_plex_pass_prices",
+        "news-provider-sunset-modal",
+        "photos-favorites",
+        "photos-metadata-edition",
+        "pms_health",
+        "rate-limit-client-token",
+        "reactions_push_notifications_settings",
+        "shared_server_notification",
+        "shared_source_notification",
+        "redirect-subscription-to-account-page",
+        "rwp-intro-price-copy",
+        "scrobbling-service-plex-tv",
+        "collections",
+        "radio",
+        "exclude restrictions",
+        "signin_with_apple",
+        "skip-data-licensing-consent",
+        "spring_serve_ad_provider",
+        "transcoder_cache",
+        "TREBLE-show-features",
+        "two-factor-authentication",
+        "unsupportedtuners",
+        "plexpass_from_billing_context",
+        "vod-schema",
+        "watch-together-invite",
+        "web_server_dashboard"
+      ]
+    },
+    "restricted": false,
+    "anonymous": false,
+    "home": false,
+    "guest": false,
+    "homeSize": 1,
+    "homeAdmin": false,
+    "maxHomeSize": 15,
+    "rememberExpiresAt": 1778781012,
+    "profile": {
+      "autoSelectAudio": false,
+      "defaultAudioAccessibility": 0,
+      "defaultAudioLanguage": "en",
+      "defaultAudioLanguages": null,
+      "defaultSubtitleLanguage": "en",
+      "defaultSubtitleLanguages": null,
+      "autoSelectSubtitle": 0,
+      "defaultSubtitleAccessibility": 0,
+      "defaultSubtitleForced": 0,
+      "watchedIndicator": 1,
+      "mediaReviewsVisibility": 0,
+      "mediaReviewsLanguages": null,
+      "mediaPostsVisibility": true
+    },
+    "entitlements": [
+      "deprecated_google_iap_activation",
+      "deprecated_itunes_iap_activation"
+    ],
+    "subscriptions": [],
+    "pastSubscriptions": [],
+    "trials": [],
+    "services": [
+      {
+        "identifier": "epg",
+        "endpoint": "https://epg.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-staging",
+        "endpoint": "https://epg-staging.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-dev",
+        "endpoint": "https://epg-dev.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq",
+        "endpoint": "https://c4412416.ipg.web.cddbp.net/webapi/xml/1.0/",
+        "token": "6iUU7VrBzA/Hz5nsS9o65Yz77qvh63pYmUN+TaVHeonhsQWlzYGcsik1opEU3toj",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq-channel-icons",
+        "endpoint": "http://akamai-b.cdn.cddbp.net/cds/2.0/image",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community",
+        "endpoint": "https://community.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata",
+        "endpoint": "https://metadata.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "scrobbling",
+        "endpoint": "https://scrobbles.plex.tv",
+        "token": "eyJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjEyMjY5NzU3LCJleHAiOjE3Nzc1NzUwMTIsImlzcyI6InBsZXgudHYiLCJhdWQiOiJzY3JvYmJsaW5nIn0.gq834-ekAKegiyr0Jg9KVSGIijVm21gPuTqapiUpSurqjI3kfmAecRKrO6v6Hmq71fpwBiHTQ-h4KVI1qnmKPfb_Nrw6Up3f_nuyvRw9bjJ2oXgv6xKGIsXxwf2u9rMikEAcncfCQ88wDOramB6XRlVOMtEtHUklAwAU6NuX3OQfmY3lQZSFQx9MwVvNzuyF4ftDjDvmwxUAbTkZX85vE5G2k59XTWyUDiV-PkRDwDWvUMwDi_Qug5vYg1vR_TQzy9WjdyA8eYr9H-lFGrRMJR5cxhL5m97BHCw8i74C-htraoEKju5UxK8XMc4gY5gGojOFnaYvPa-jZuO3UArctw",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-dev",
+        "endpoint": "https://metadata-dev.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-provider",
+        "endpoint": "https://mpm.plex.tv/",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tmsapi",
+        "endpoint": "https://tmsapi.plex.tv/v1.1/",
+        "token": "a0VC3zjGN7FmzvlZKIuRRUjLCRoQkgY2jwJsLgi8+OQ=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "subtitles-search",
+        "endpoint": "https://metadata.provider.plex.tv/library/streams/matches",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "acoustid",
+        "endpoint": "https://acoustid.plex.tv/",
+        "token": "XxQtK3u05uaxTaZ6Y6jcrw==",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "X46ofmSoyOTWjBU4oEx0Rb0ATQjYW31IgFeXw3+/n5hMfGoF7PLEMPrLT9v/zqV1",
+        "secret": "H8q1AfgeOcf8+wx2ODos1mLBkmsSE4PMCJkkdx27xNwpzzKVV3up6gZJb+teyIOw",
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind-search",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "4HRR+YgScsy+71q8J31KgROAuPkWvsus8XQuVFjYUiTjw5f+LesQ8MAgEcjnuYxW",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tvdb",
+        "endpoint": "https://api4.thetvdb.com/",
+        "token": "CFlmhH676IvrFij0l4BR1YNRtyHjz+9EAH+GU5ZgncfJ3ufdmzWK/3giK1Ovei7u",
+        "secret": null,
+        "status": "online"
+      }
+    ],
+    "adsConsent": null,
+    "adsConsentSetAt": null,
+    "adsConsentReminderAt": null,
+    "experimentalFeatures": true,
+    "twoFactorEnabled": true,
+    "backupCodesCreated": true,
+    "attributionPartner": null
+  }
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  797429ms] [LOG] [auth-host] received message {
+  "type": "AUTH_COMPLETE",
+  "response": {
+    "id": 12269757,
+    "uuid": "2799ef1ddea6e89b",
+    "username": "outragiac",
+    "title": "outragiac",
+    "email": "REDACTED",
+    "friendlyName": "",
+    "locale": null,
+    "confirmed": true,
+    "joinedAt": 1485235288,
+    "emailOnlyAuth": false,
+    "hasPassword": true,
+    "protected": false,
+    "thumb": "https://plex.tv/users/2799ef1ddea6e89b/avatar?c=1777571412",
+    "authToken": "REDACTED",
+    "mailingListStatus": "unsubscribed",
+    "mailingListActive": false,
+    "scrobbleTypes": "",
+    "country": "US",
+    "subscription": {
+      "active": false,
+      "subscribedAt": null,
+      "status": "Inactive",
+      "paymentService": null,
+      "plan": null,
+      "features": [
+        "guided-upgrade",
+        "increase-password-complexity",
+        "upgrade-3ds2",
+        "enable-create-payment-account-age-check",
+        "ad-countdown-timer",
+        "adaptive_bitrate",
+        "amazon-loop-debug",
+        "Android - Dolby Vision",
+        "Android - PiP",
+        "avod-ad-analysis",
+        "avod-new-media",
+        "blacklist_get_signin",
+        "CU Sunset",
+        "client-radio-stations",
+        "cloudflare-turnstile-required",
+        "comments_and_replies_push_notifications",
+        "friend_request_push_notifications",
+        "community_friends_and_followers_new_followers_push",
+        "community_access_plex_tv",
+        "community_friends_group_notifications",
+        "companions_sonos",
+        "custom-home-removal",
+        "disable-facebook-auth",
+        "disable_home_user_friendships",
+        "disable_sharing_friendships",
+        "drm_support",
+        "le_isrg_root_x1",
+        "enable-create-payment-methods",
+        "federated-auth",
+        "global-continue-watching",
+        "home",
+        "HRK_enable_EUR",
+        "ios14-privacy-banner",
+        "iterable-notification-tokens",
+        "keep-payment-method",
+        "kevin-bacon",
+        "lets_encrypt",
+        "lightning-dvr-pivot",
+        "livetv",
+        "live-tv-support-incomplete-segments",
+        "tuner-sharing",
+        "metadata_search",
+        "vod_cloudflare",
+        "new_plex_pass_prices",
+        "news-provider-sunset-modal",
+        "photos-favorites",
+        "photos-metadata-edition",
+        "pms_health",
+        "rate-limit-client-token",
+        "reactions_push_notifications_settings",
+        "shared_server_notification",
+        "shared_source_notification",
+        "redirect-subscription-to-account-page",
+        "rwp-intro-price-copy",
+        "scrobbling-service-plex-tv",
+        "collections",
+        "radio",
+        "exclude restrictions",
+        "signin_with_apple",
+        "skip-data-licensing-consent",
+        "spring_serve_ad_provider",
+        "transcoder_cache",
+        "TREBLE-show-features",
+        "two-factor-authentication",
+        "unsupportedtuners",
+        "plexpass_from_billing_context",
+        "vod-schema",
+        "watch-together-invite",
+        "web_server_dashboard"
+      ]
+    },
+    "restricted": false,
+    "anonymous": false,
+    "home": false,
+    "guest": false,
+    "homeSize": 1,
+    "homeAdmin": false,
+    "maxHomeSize": 15,
+    "rememberExpiresAt": 1778781012,
+    "profile": {
+      "autoSelectAudio": false,
+      "defaultAudioAccessibility": 0,
+      "defaultAudioLanguage": "en",
+      "defaultAudioLanguages": null,
+      "defaultSubtitleLanguage": "en",
+      "defaultSubtitleLanguages": null,
+      "autoSelectSubtitle": 0,
+      "defaultSubtitleAccessibility": 0,
+      "defaultSubtitleForced": 0,
+      "watchedIndicator": 1,
+      "mediaReviewsVisibility": 0,
+      "mediaReviewsLanguages": null,
+      "mediaPostsVisibility": true
+    },
+    "entitlements": [
+      "deprecated_google_iap_activation",
+      "deprecated_itunes_iap_activation"
+    ],
+    "subscriptions": [],
+    "pastSubscriptions": [],
+    "trials": [],
+    "services": [
+      {
+        "identifier": "epg",
+        "endpoint": "https://epg.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-staging",
+        "endpoint": "https://epg-staging.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "epg-dev",
+        "endpoint": "https://epg-dev.provider.plex.tv",
+        "token": "RkHIzgbqTjP2giDabsWdbBB9o4YNyhS6CqbTgwfKAOc=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq",
+        "endpoint": "https://c4412416.ipg.web.cddbp.net/webapi/xml/1.0/",
+        "token": "6iUU7VrBzA/Hz5nsS9o65Yz77qvh63pYmUN+TaVHeonhsQWlzYGcsik1opEU3toj",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "eyeq-channel-icons",
+        "endpoint": "http://akamai-b.cdn.cddbp.net/cds/2.0/image",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "graph-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-dev",
+        "endpoint": "https://community-dev.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community-staging",
+        "endpoint": "https://community-staging.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "community",
+        "endpoint": "https://community.plex.tv",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata",
+        "endpoint": "https://metadata.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "scrobbling",
+        "endpoint": "https://scrobbles.plex.tv",
+        "token": "eyJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjEyMjY5NzU3LCJleHAiOjE3Nzc1NzUwMTIsImlzcyI6InBsZXgudHYiLCJhdWQiOiJzY3JvYmJsaW5nIn0.gq834-ekAKegiyr0Jg9KVSGIijVm21gPuTqapiUpSurqjI3kfmAecRKrO6v6Hmq71fpwBiHTQ-h4KVI1qnmKPfb_Nrw6Up3f_nuyvRw9bjJ2oXgv6xKGIsXxwf2u9rMikEAcncfCQ88wDOramB6XRlVOMtEtHUklAwAU6NuX3OQfmY3lQZSFQx9MwVvNzuyF4ftDjDvmwxUAbTkZX85vE5G2k59XTWyUDiV-PkRDwDWvUMwDi_Qug5vYg1vR_TQzy9WjdyA8eYr9H-lFGrRMJR5cxhL5m97BHCw8i74C-htraoEKju5UxK8XMc4gY5gGojOFnaYvPa-jZuO3UArctw",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-dev",
+        "endpoint": "https://metadata-dev.provider.plex.tv",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "metadata-provider",
+        "endpoint": "https://mpm.plex.tv/",
+        "token": null,
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tmsapi",
+        "endpoint": "https://tmsapi.plex.tv/v1.1/",
+        "token": "a0VC3zjGN7FmzvlZKIuRRUjLCRoQkgY2jwJsLgi8+OQ=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "subtitles-search",
+        "endpoint": "https://metadata.provider.plex.tv/library/streams/matches",
+        "token": "1vme2aaK6G8fZFtFyKeSmInEvdjpjsHEto45VgX1K0c=",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "acoustid",
+        "endpoint": "https://acoustid.plex.tv/",
+        "token": "XxQtK3u05uaxTaZ6Y6jcrw==",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "X46ofmSoyOTWjBU4oEx0Rb0ATQjYW31IgFeXw3+/n5hMfGoF7PLEMPrLT9v/zqV1",
+        "secret": "H8q1AfgeOcf8+wx2ODos1mLBkmsSE4PMCJkkdx27xNwpzzKVV3up6gZJb+teyIOw",
+        "status": "online"
+      },
+      {
+        "identifier": "lyricfind-search",
+        "endpoint": "https://lyricfind.plex.tv/",
+        "token": "4HRR+YgScsy+71q8J31KgROAuPkWvsus8XQuVFjYUiTjw5f+LesQ8MAgEcjnuYxW",
+        "secret": null,
+        "status": "online"
+      },
+      {
+        "identifier": "tvdb",
+        "endpoint": "https://api4.thetvdb.com/",
+        "token": "CFlmhH676IvrFij0l4BR1YNRtyHjz+9EAH+GU5ZgncfJ3ufdmzWK/3giK1Ovei7u",
+        "secret": null,
+        "status": "online"
+      }
+    ],
+    "adsConsent": null,
+    "adsConsentSetAt": null,
+    "adsConsentReminderAt": null,
+    "experimentalFeatures": true,
+    "twoFactorEnabled": true,
+    "backupCodesCreated": true,
+    "attributionPartner": null
+  }
+} @ https://app.plex.tv/auth/js/main-792-be0db37ab96a03475f07-plex-4.153.2-bc1efdc.js:0
+[  797930ms] [LOG] [auth-form:finalize] forwarding to http://127.0.0.1:32400/web/index.html#!/login?pinID=1774103351 @ https://app.plex.tv/auth-form/js/295-295-c345b60bd79f8ace6101-plex-4.153.2-bc1efdc.js:1
+[  798210ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[  798215ms] [WARNING] myPlexAccessToken is not in VolatileWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798215ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798216ms] [WARNING] experience is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798216ms] [WARNING] experience is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798216ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798216ms] [WARNING] skipSignIn is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798216ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[  798218ms] [LOG] [Player] com.apple.fps.1_0 is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798218ms] [LOG] [Player] com.microsoft.playready is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798218ms] [LOG] [Player] com.widevine.alpha is unavailable: Unsupported keySystem or supportedConfigurations. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798219ms] [WARNING] settingsv2 is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798219ms] [WARNING] deviceSettings is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798219ms] [WARNING] myPlexAccessToken is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798219ms] [LOG] [UserManager] autoLogin false @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798228ms] [LOG] [Sources] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798229ms] [LOG] [Sources] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798229ms] [LOG] [Servers] Initializing... @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798232ms] [LOG] [Servers] Initialize server without token, [Bundled], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798233ms] [LOG] [Servers] Initialize server without token, [Loopback], http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798233ms] [LOG] [Servers] Waiting for initial servers = [Bundled], [Loopback], plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798234ms] [LOG] [Primary Server] Waiting to set the primary server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798234ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798234ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798234ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798234ms] [LOG] [Commands] Executing testServerConnection @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798235ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798235ms] [LOG] [Servers] Finished initialization @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798272ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://127.0.0.1:32400/web/index.html#!/login:0
+[  798288ms] [LOG] [Connections] Testing connection for [Bundled] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798289ms] [LOG] [Connections] Testing legacy connection for [Bundled] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798290ms] [LOG] [Connections] Testing connection for [Loopback] at http://127.0.0.1:32400/media/providers @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798290ms] [LOG] [Connections] Testing legacy connection for [Loopback] at http://127.0.0.1:32400 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798291ms] [LOG] [Connections] Testing connection for plex.tv at https://clients.plex.tv/monitoring/health @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798292ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  798292ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  798292ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798292ms] [WARNING] [Connections] [Bundled] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798293ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798293ms] [LOG] [Identity] Requesting the machine identifier of [Bundled] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798293ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  798293ms] [ERROR] Failed to load resource: the server responded with a status of 406 (Not Acceptable) @ http://127.0.0.1:32400/media/providers?X-Plex-Product=Plex%20Web&X-Plex-Version=4.147.1&X-Plex-Client-Identifier=yf5d4vk1kyszxlsax5qz8hgh&X-Plex-Platform=Chrome&X-Plex-Platform-Version=147.0&X-Plex-Features=external-media%2Cindirect-media%2Chub-style-list&X-Plex-Model=bundled&X-Plex-Device=OSX&X-Plex-Device-Name=Chrome&X-Plex-Device-Screen-Resolution=1337x1119%2C3440x1440&X-Plex-Language=en&X-Plex-Session-Id=948d4648-d2b4-4f10-887a-76381c863acd:0
+[  798293ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798293ms] [WARNING] [Connections] [Loopback] is unauthorized at http://127.0.0.1:32400/media/providers (Status 406) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798294ms] [LOG] [Commands] Executing populateServerIdentity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798294ms] [LOG] [Identity] Requesting the machine identifier of [Loopback] at http://127.0.0.1:32400/identity @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798295ms] [LOG] [Identity] Machine identifier found for [Bundled]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798296ms] [LOG] [Identity] Machine identifier found for [Loopback]: a502ee4ff55fdf1a0fdd08eff5ccefba47b337d4 @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798404ms] [LOG] [Connections] plex.tv connected at https://clients.plex.tv/monitoring/health @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798404ms] [INFO] [Connections] Active connection to plex.tv is https://clients.plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798405ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798405ms] [WARNING] myPlexAccessToken is not in PersistentWebStorage @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798405ms] [LOG] [User] Not attempting to create an anonymous token. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798405ms] [LOG] [User] tokenPromise failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798407ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798408ms] [WARNING] [Connections] All connections to [Bundled] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798408ms] [LOG] [Servers] Waiting for initial servers = [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798409ms] [WARNING] [Identity] [Loopback] and [Bundled] (cached) collide @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798409ms] [LOG] [Identity] Merging [Loopback] into [Bundled] (cached) @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798410ms] [WARNING] [Servers] [Loopback] was removed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798410ms] [LOG] [Connections] Aborting all pending connection tests for [Loopback] @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798410ms] [LOG] [Commands] Executing abortServerConnectionTest @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798410ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798411ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798411ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798411ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798411ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798411ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798412ms] [WARNING] [Connections] All connections to [Loopback] failed @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798412ms] [WARNING] [Servers] Failed to request resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798412ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798840ms] [LOG] [Servers] Finding resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798841ms] [LOG] [Primary Server] Waiting for any owned server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798844ms] [LOG] [Servers] Waiting for additional resources from plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798847ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798872ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798874ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798876ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798877ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798880ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798885ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798885ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798886ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798886ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798892ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798892ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798893ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798893ms] [WARNING] [CORS] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798980ms] [LOG] [Servers] Found 0 resources through plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798980ms] [LOG] [Servers] Found all servers = plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798980ms] [LOG] [Primary Server] Waiting for any eligible server to connect @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  798980ms] [LOG] [Primary Server] Waiting for any eligible server @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  799109ms] [WARNING] Did not move header "accept" to query string. This can result in an unnecessary OPTIONS preflight request. @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  799208ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  800407ms] [WARNING] [Companion] No companion found @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  804988ms] [LOG] [MediaElement] Creating new media element. type: audio @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  805000ms] [LOG] [MediaElement] Releasing media element to pool. type: audio @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[  813519ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:32400/web/index.html#!/settings/account:0
+[267327570ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267327571ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267329581ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267329581ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267333585ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[267333586ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267333587ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267339591ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[267339592ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267339593ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267347596ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[267347597ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267347598ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267357600ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[267357602ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267357602ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267369603ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[267369604ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267369604ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267379476ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[267379476ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267383607ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267383607ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267399610ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[267399612ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267399613ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[267401137ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272910460ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272910461ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272912465ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272912465ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272916467ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[272916469ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272916469ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272922471ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[272922472ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272922472ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272930474ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[272930475ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272930475ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272940478ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[272940478ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272940478ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272943059ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[272943059ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272952480ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272952480ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272960993ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[272961010ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272966485ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272966485ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272982488ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[272982489ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272982489ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[272982915ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276428493ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276428493ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276430500ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276430501ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276434502ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[276434504ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276434504ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276440507ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[276440509ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276440509ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276448513ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[276448515ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276448515ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276458518ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[276458518ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276458519ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276470520ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[276470522ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276470522ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276484522ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[276484523ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276484523ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276484719ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[276484720ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276500527ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276500527ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[276500906ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371296291ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371296291ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371298295ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371298295ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371302297ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371302298ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371302298ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371308302ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371308306ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371308306ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371316308ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371316308ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371316309ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371326310ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371326311ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371326311ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371338314ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371338316ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371338317ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371352319ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371352320ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371352320ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371368321ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371368324ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371368324ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371368983ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[371368985ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371386328ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371386328ms] [LOG] [Connections] Retrying server events connection for plex.tv in 20 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[371386705ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384875959ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384875960ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384877965ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384877966ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384881967ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384881968ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384881968ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384887970ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384887971ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384887971ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384895973ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384895974ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384895974ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384905975ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384905976ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384905977ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384917979ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384917980ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384917980ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384931983ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384931987ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384931987ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384943310ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384943314ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384947990ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384947990ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384965993ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[384966007ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384966007ms] [LOG] [Connections] Retrying server events connection for plex.tv in 20 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[384966400ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386935577ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386935577ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386937581ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386937581ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386941583ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[386941583ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386941583ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386947585ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[386947585ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386947585ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386955587ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[386955588ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386955589ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386965590ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[386965591ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386965592ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386977594ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[386977596ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386977596ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386981904ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[386981905ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386991599ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386991599ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[386992103ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[386992103ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[387007602ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[387007602ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[387008022ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388170979ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388170979ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388172981ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388172981ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388176982ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[388176984ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388176984ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388182986ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[388182986ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388182987ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388190987ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[388190989ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388190989ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388200990ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[388200991ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388200991ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388212993ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[388212994ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388212994ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388218089ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[388218091ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388226997ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388226997ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388227502ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[388227502ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388243001ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388243001ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[388243320ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389042258ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389042258ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389044260ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389044260ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389048262ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389048262ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389048262ms] [LOG] [Connections] Retrying server events connection for plex.tv in 6 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389054264ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389054265ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389054266ms] [LOG] [Connections] Retrying server events connection for plex.tv in 8 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389062268ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389062269ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389062269ms] [LOG] [Connections] Retrying server events connection for plex.tv in 10 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389072270ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389072272ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389072272ms] [LOG] [Connections] Retrying server events connection for plex.tv in 12 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389084273ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389084276ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389084277ms] [LOG] [Connections] Retrying server events connection for plex.tv in 14 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389098278ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389098279ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389098279ms] [LOG] [Connections] Retrying server events connection for plex.tv in 16 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389114281ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389114282ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389114283ms] [LOG] [Connections] Retrying server events connection for plex.tv in 18 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389132286ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389132290ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389132290ms] [LOG] [Connections] Retrying server events connection for plex.tv in 20 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389152292ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389152293ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389152293ms] [LOG] [Connections] Retrying server events connection for plex.tv in 22 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389174294ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389174296ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389174296ms] [LOG] [Connections] Retrying server events connection for plex.tv in 24 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389198298ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389198300ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389198301ms] [LOG] [Connections] Retrying server events connection for plex.tv in 26 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389224302ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389224304ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389224305ms] [LOG] [Connections] Retrying server events connection for plex.tv in 28 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389252306ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389252315ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389252316ms] [LOG] [Connections] Retrying server events connection for plex.tv in 30 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389257041ms] [ERROR] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389257382ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389282322ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389282324ms] [LOG] [Connections] Retrying server events connection for plex.tv in 30 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389312326ms] [WARNING] WebSocket connection to 'wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=JUzh6zdGAqME3RRdmBhS' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:32400/web/js/main-8792-681b145bfe8a22701a49-plex-4.147.1-4ca0656.js:1
+[389312329ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389312329ms] [LOG] [Connections] Retrying server events connection for plex.tv in 30 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[389312719ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[394461158ms] [WARNING] [CloudServerEventManager] Unexpectedly closed server event connection to plex.tv @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[394461159ms] [LOG] [Connections] Retrying server events connection for plex.tv in 2 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[394463163ms] [LOG] [CloudServerEventManager] Opening server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[394463163ms] [LOG] [Connections] Retrying server events connection for plex.tv in 4 seconds @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1
+[394463552ms] [INFO] [CloudServerEventManager] Opened server event connection to plex.tv at wss://pubsub.plex.tv/sub/websockets/12269757/yf5d4vk1kyszxlsax5qz8hgh?X-Plex-Token=REDACTED @ http://127.0.0.1:32400/web/js/3115-3115-392610b7bb1c3beeb77e-plex-4.147.1-4ca0656.js:1

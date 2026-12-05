@@ -1,0 +1,312 @@
+:root {
+  --font-size: 16px;
+  --font-family-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  /* The default background color for the application. */
+  --background: rgba(255, 255, 255, 1.00);
+  /* The default color for elements or text that appears on top of the background. */
+  --foreground: rgba(0, 0, 0, 0.87);
+  /* The background color for cards, modals, and other containers. */
+  --card: rgba(255, 255, 255, 1.00);
+  /* The default color for text or elements that appear on top of cards, modals and other background containers. */
+  --card-foreground: rgba(0, 0, 0, 0.87);
+  /* The background color for dropdowns and tooltips. */
+  --popover: rgba(255, 255, 255, 1.00);
+  /* The default color for text or elements that appear on top of dropdowns and tooltips. */
+  --popover-foreground: rgba(0, 0, 0, 0.87);
+  /* The primary color used for buttons, links, and other interactive elements. */
+  --primary: rgba(25, 118, 210, 1.00);
+  /* The default color for text or elements that appear on top of primary colored elements. */
+  --primary-foreground: rgba(255, 255, 255, 1.00);
+  /* The secondary color used for secondary(but NOT-DESTRUCTIVE) buttons and interactive elements. */
+  --secondary: rgba(156, 39, 176, 1.00);
+  /* The default color for text or elements that appear on top of secondary colored elements. */
+  --secondary-foreground: rgba(255, 255, 255, 1.00);
+  /* The muted color used for less prominent elements, such as disabled buttons or disabled text. */
+  --muted: rgba(245, 245, 245, 1.00);
+  /* The default color for text or elements that appear on top of muted colored elements. */
+  --muted-foreground: rgba(0, 0, 0, 0.38);
+  /* The accent color used for highlights, links, and other interactive elements. */
+  --accent: rgba(213, 0, 249, 1.00);
+  /* The default color for text or elements that appear on top of accent colored elements. */
+  --accent-foreground: rgba(255, 255, 255, 1.00);
+  /* The color used for background in destructive actions, such as delete buttons or error messages. */
+  --destructive: rgba(211, 47, 47, 1.00);
+  /* The default color for text or elements that appear on top of destructive colored elements. */
+  --destructive-foreground: rgba(255, 255, 255, 1.00);
+  /* The default border color for elements such as inputs, buttons, and other containers. */
+  --border: #0000001f;
+  /* The default background color for input fields once the text has been filled. Should be either transparent or match the input-background. */
+  --input: rgba(0, 0, 0, 0);
+  /* The default background color for input fields, text areas, and other input elements. */
+  --input-background: rgba(0, 0, 0, 0);
+  /* The color for focus rings, outlines, and other focus indicators. */
+  --ring: rgba(25, 118, 210, 1.00);
+  /* Shadow for small elevations, such as cards or modals. */
+  --elevation-sm: 0px 1px 3px 0px #0000001f, 0px 1px 1px 0px #00000024, 0px 2px 1px -1px #00000033;
+  /* The color for chart elements, such as a bar or line in a chart. */
+  --chart-1: rgba(213, 0, 249, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-2: rgba(25, 118, 210, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-3: rgba(46, 125, 50, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-4: rgba(239, 108, 0, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-5: rgba(211, 47, 47, 1.00);
+  /* The default border radius for elements such as buttons, tooltip, and other containers. */
+  --radius: 8px;
+  /* The default padding/margin inside cards */
+  --card-padding: 12px;
+  /* The background color for sidebars, navigation menus, and other persistent elements. */
+  --sidebar: rgba(245, 245, 245, 1.00);
+  /* The default color for text or elements that appear on top of sidebars, navigation menus, and other persistent elements. */
+  --sidebar-foreground: rgba(0, 0, 0, 0.87);
+  /* The primary color used for buttons, links, and other interactive elements in sidebars and navigation menus. */
+  --sidebar-primary: rgba(25, 118, 210, 1.00);
+  /* The default color for text or elements that appear on top of primary colored elements in sidebars and navigation menus. */
+  --sidebar-primary-foreground: rgba(255, 255, 255, 1.00);
+  /* The accent color used for highlights, links, and other interactive elements in sidebars and navigation menus. */
+  --sidebar-accent: rgba(213, 0, 249, 1.00);
+  /* The default color for text or elements that appear on top of accent colored elements in sidebars and navigation menus. */
+  --sidebar-accent-foreground: rgba(255, 255, 255, 1.00);
+  /* The default border color for elements in sidebars and navigation menus. */
+  --sidebar-border: rgba(0, 0, 0, 1.00);
+  /* The default color for focus rings, outlines, and other focus indicators in sidebars and navigation menus. */
+  --sidebar-ring: rgba(25, 118, 210, 1.00);
+  
+  /* Typography font sizes */
+  --text-h1: 96px;
+  --text-h2: 60px;
+  --text-h3: 48px;
+  --text-h4: 34px;
+  --text-h5: 24px;
+  --text-h6: 20px;
+  --text-body1: 16px;
+  --text-body2: 14px;
+  --text-body3: 12px;
+  --text-base: var(--text-body1);
+  --text-label: 12px;
+  --text-button-large: 15px;
+  --text-overline: 10px;
+  
+  /* Font weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 700;
+  --font-weight-bold: 700;
+
+  /* ── Contrast-safe muted text tokens (WCAG AA 4.5:1 minimum) ──────────────
+   * Used in place of opacity-based dimming on sidebar/card backgrounds.
+   *
+   * Light mode sidebar bg: #F5F5F5
+   *   --text-muted:  rgba(0,0,0,0.62) → blended ≈ rgb(93,93,93)   → 6.1:1 ✓
+   *   --text-subtle: rgba(0,0,0,0.54) → blended ≈ rgb(112,112,112) → 4.8:1 ✓
+   * ─────────────────────────────────────────────────────────────────────────── */
+  --text-muted: rgba(0, 0, 0, 0.62);
+  --text-subtle: rgba(0, 0, 0, 0.54);
+}
+
+/* ── Dark mode CSS variable overrides ── */
+.dark {
+  --background: rgba(9, 9, 11, 1.00);
+  --foreground: rgba(250, 250, 250, 0.87);
+  --card: rgba(24, 24, 27, 1.00);
+  --card-foreground: rgba(250, 250, 250, 0.87);
+  --popover: rgba(24, 24, 27, 1.00);
+  --popover-foreground: rgba(250, 250, 250, 0.87);
+  --primary: rgba(25, 118, 210, 1.00);
+  --primary-foreground: rgba(255, 255, 255, 1.00);
+  --secondary: rgba(156, 39, 176, 1.00);
+  --secondary-foreground: rgba(255, 255, 255, 1.00);
+  --muted: rgba(39, 39, 42, 1.00);
+  --muted-foreground: rgba(250, 250, 250, 0.38);
+  --accent: rgba(213, 0, 249, 1.00);
+  --accent-foreground: rgba(255, 255, 255, 1.00);
+  --destructive: rgba(211, 47, 47, 1.00);
+  --destructive-foreground: rgba(255, 255, 255, 1.00);
+  --border: #ffffff1f;
+  --input: rgba(255, 255, 255, 0.00);
+  --input-background: rgba(255, 255, 255, 0.00);
+  --ring: rgba(25, 118, 210, 1.00);
+  --sidebar: rgba(18, 18, 18, 1.00);
+  --sidebar-foreground: rgba(250, 250, 250, 0.87);
+  --sidebar-primary: rgba(25, 118, 210, 1.00);
+  --sidebar-primary-foreground: rgba(255, 255, 255, 1.00);
+  --sidebar-accent: rgba(213, 0, 249, 1.00);
+  --sidebar-accent-foreground: rgba(255, 255, 255, 1.00);
+  --sidebar-border: rgba(0, 0, 0, 1.00);
+  --sidebar-ring: rgba(25, 118, 210, 1.00);
+  /* Dark mode contrast-safe muted text
+   * Dark sidebar bg: #121212
+   *   --text-muted:  rgba(255,255,255,0.72) → blended ≈ rgb(188,188,188) → 9.9:1 ✓
+   *   --text-subtle: rgba(255,255,255,0.62) → blended ≈ rgb(165,165,165) → 7.7:1 ✓ */
+  --text-muted: rgba(255, 255, 255, 0.72);
+  --text-subtle: rgba(255, 255, 255, 0.62);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --spacing-card-padding: var(--card-padding);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --shadow-elevation-sm: var(--elevation-sm);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-family-base);
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-family: var(--font-family-base);
+      font-size: var(--text-h1);
+      font-weight: var(--font-weight-light);
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-family: var(--font-family-base);
+      font-size: var(--text-h2);
+      font-weight: var(--font-weight-light);
+      line-height: 1.2;
+    }
+
+    h3 {
+      font-family: var(--font-family-base);
+      font-size: var(--text-h3);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.2;
+    }
+
+    h4 {
+      font-family: var(--font-family-base);
+      font-size: var(--text-h4);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.2;
+    }
+
+    h5 {
+      font-family: var(--font-family-base);
+      font-size: var(--text-h5);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.2;
+    }
+
+    h6 {
+      font-family: var(--font-family-base);
+      font-size: var(--text-h6);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.2;
+    }
+
+    p {
+      font-family: var(--font-family-base);
+      font-size: var(--text-body1);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-family: var(--font-family-base);
+      font-size: var(--text-label);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    button {
+      font-family: var(--font-family-base);
+      font-size: var(--text-body1);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-family: var(--font-family-base);
+      font-size: var(--text-body1);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+/* Typography utility classes */
+.body1 {
+  font-family: var(--font-family-base);
+  font-size: var(--text-body1);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.5;
+}
+
+.body2 {
+  font-family: var(--font-family-base);
+  font-size: var(--text-body2);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.5;
+}
+
+.body3 {
+  font-family: var(--font-family-base);
+  font-size: var(--text-body3);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.5;
+}
+
+/* Special button large typography */
+.button-large {
+  font-family: var(--font-family-base);
+  font-size: var(--text-button-large);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+html {
+  font-size: var(--font-size);
+}

@@ -1,0 +1,32 @@
+- generic [ref=e5]:
+  - status
+  - group [ref=e48]:
+    - alert [ref=e50]
+    - alert [ref=e52]
+  - toolbar "Help/zoom toolbar" [ref=e56]:
+    - button "Help" [ref=e58]:
+      - img
+  - region "Consent Manager" [ref=e59]:
+    - generic [ref=e60]:
+      - text: This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Our use of some cookies may be considered a sale, sharing for behavioral advertising, or targeted advertising. For more, see our
+      - link "privacy policy" [ref=e61]:
+        - /url: /privacy/
+      - text: . California Residents can learn how personal information is
+      - link "collected" [ref=e62]:
+        - /url: /privacy/#ca-notice
+      - text: ", including how it is"
+      - link "used" [ref=e63]:
+        - /url: /privacy/#purpose
+      - text: ", whether it is"
+      - link "“sold” or “shared”" [ref=e64]:
+        - /url: /privacy/#ca-notice
+      - text: ", and how long it is"
+      - link "retained" [ref=e65]:
+        - /url: /privacy/#retention
+      - text: .
+    - button "Opt out" [ref=e67]:
+      - generic:
+        - generic:
+          - generic: Opt out
+    - button [ref=e69]:
+      - img [ref=e71]

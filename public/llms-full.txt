@@ -1,0 +1,336 @@
+# Listyo — Full Specification for LLM Indexing
+# https://listyo.com/llms-full.txt
+# Follows the llmstxt.org extended specification.
+# Updated: 2026-03-18
+
+> Listyo is a community-driven local marketplace where people in Austin, Texas buy, sell, and discover unique items from verified local sellers. Think of it as a social-first Craigslist — with seller profiles, real-time chat, an interactive map, and a curated feed of trending local listings.
+
+---
+
+## Product Overview
+
+- **Name:** Listyo
+- **Type:** Progressive Web App (PWA) — no download required
+- **Primary Market:** Austin, TX metro area (latitude 30.2672° N, longitude 97.7431° W)
+- **Business Model:** Free to use. Optional paid tier (Listyo Premium) for sellers.
+- **Status:** Live at https://listyo.com
+- **Social:** X/Twitter @listyo · Instagram @listyo · TikTok @listyo
+
+---
+
+## What is Listyo?
+
+Listyo is a free web application for discovering and trading local goods and services in the Austin, TX metro area. Users can browse 46 active listings on an interactive tile map, explore curated category feeds with infinite scroll, save listings, follow local sellers, and message buyers or sellers in real time inside the app.
+
+Listyo is designed to feel social-first: seller profiles have follower counts and ratings, listings surface via a curated algorithmic feed (not just recency), and the messaging system shows typing indicators and read receipts.
+
+---
+
+## Target Audience
+
+- **Buyers** — people searching for unique, affordable local finds near Austin, TX
+- **Sellers** — individuals and small businesses who want to reach local buyers instantly with zero listing fees
+- **Renters** — people searching for rooms, apartments, guest houses, and ADUs in the Austin metro
+- **Musicians** — buyers and sellers of guitars, keyboards, drums, amps, PA systems, and studio equipment
+- **Event-goers** — people buying and selling concert, festival, sports, comedy, and theater tickets
+- **Freelancers** — people finding local gigs, part-time, full-time, and contract work near Austin
+
+---
+
+## Full Category Taxonomy
+
+### Electronics
+- Laptops (MacBook, Windows laptops, gaming laptops)
+- Phones & Smartphones (iPhone, Android, unlocked)
+- Tablets & iPads
+- Desktop Computers
+- Monitors & Displays
+- Audio & Headphones (over-ear, in-ear, wireless, noise-cancelling)
+- Cameras (mirrorless, DSLR, point-and-shoot, action cameras, drones)
+- Gaming & Consoles (PS5, Xbox, Nintendo Switch, PC gaming, VR/AR)
+- TVs & Home Theater
+- Studio Equipment (mixers, microphones, PA systems, audio interfaces)
+- PC Peripherals & Drawing Tablets
+- Wearables (smartwatches, fitness trackers)
+
+### Musical Instruments
+- Electric Guitars (Fender, Gibson, PRS, Telecaster, Stratocaster, Les Paul)
+- Acoustic Guitars (dreadnought, parlour, jumbo)
+- Bass Guitars (4-string, 5-string, fretless)
+- Classical Guitars
+- Keyboards & Stage Pianos (Roland, Yamaha, Korg, Kawai)
+- Synthesizers (analog, digital, modular)
+- Drums & Percussion (acoustic kits, electronic kits, drum machines)
+- Amplifiers (guitar amps, bass amps, combo amps, heads + cabs)
+- Guitar Effects Pedals
+- Brass & Woodwind (trumpet, saxophone, clarinet, flute)
+- DJ Equipment (turntables, CDJs, DJ controllers, mixers)
+
+### Event Tickets
+- Concerts & Live Music (all genres — country, hip-hop, rock, EDM, jazz, classical)
+- Festivals (ACL, SXSW, Levitation, Free Week, Austin Pride)
+- Sports (UT Longhorns, Round Rock Express, Austin FC)
+- Comedy Shows
+- Theater, Opera & Dance
+
+### Jobs & Gigs
+- Full-Time Positions
+- Part-Time Roles
+- Contract & Freelance Work
+- One-off Gigs (moving help, yard work, photography, design, coding)
+
+### Rooms & Rentals
+- Rooms for Rent (shared housing, co-living)
+- Studio Apartments
+- 1-Bedroom Apartments
+- 2-Bedroom Apartments
+- Houses for Rent
+- Guest Houses & ADUs
+
+### Furniture
+- Sofas & Couches
+- Tables & Dining sets
+- Chairs (office, accent, dining)
+- Beds & Bedroom furniture
+- Storage (shelves, dressers, wardrobes)
+- Desks & Office furniture
+- Outdoor Furniture
+
+### Clothing & Accessories
+- Women's Clothing
+- Men's Clothing
+- Kids' Clothing
+- Shoes (all genders)
+- Bags & Purses
+- Jewelry & Watches
+
+### Home & Garden
+- Kitchen & Dining (cookware, appliances, tableware)
+- Bedding & Bath
+- Décor & Art
+- Lighting (lamps, pendants, smart bulbs)
+- Garden Tools & Plants
+
+### Free Items
+- Electronics (working and for-parts)
+- Furniture
+- Clothing
+- Books & Media
+- Miscellaneous household items
+
+### Wanted Listings
+- Buyers actively seeking electronics, furniture, clothing, vehicles, instruments
+
+---
+
+## All Active Routes
+
+| Route | Description | Priority |
+|---|---|---|
+| /home | Shop home — curated carousels (Best Deals, Just Listed, Trending in Austin, category feeds, Brands We Like) | 1.0 |
+| /explore | Full listing feed — all 46 listings, filterable by category, sortable by price/distance/recency | 0.9 |
+| /listings | Interactive map — all listings pinned on a real Leaflet tile map centred on Austin | 0.9 |
+| /places | Places map — local shops, pop-ups, and sellers near Austin | 0.8 |
+| /create | Create listing — 6-step form (photos, title, price, specs, description, location) | 0.8 |
+| /premium | Listyo Premium — boosted placement, analytics, priority support | 0.7 |
+| /messages | In-app chat — full messaging system with unread badges and listing context cards | 0.6 |
+| /profile | Seller profile — active listings, follower count, rating, join date | 0.6 |
+| /saved | Saved listings — bookmarked items | 0.5 |
+| /referrals | Referral programme — earn free Premium months | 0.5 |
+| /notifications | Activity notifications | 0.4 |
+| /recents | Recently viewed listings | 0.4 |
+| /settings | Account settings, privacy, notifications, display | 0.3 |
+
+---
+
+## All 46 Active Listings (March 2026)
+
+### Electronics
+1. MacBook Pro 14" (M4, 2024) — $1,200 — East Austin — Electronics › Laptops
+2. iPhone 15 Pro Max 256GB (Unlocked) — $999 — Downtown Austin — Electronics › Phones
+3. Sony WH-1000XM5 Headphones — $199 — Mueller District — Electronics › Headphones
+4. Nikon Z6 III Mirrorless Camera + 24-70mm — $2,100 — Bouldin Creek — Electronics › Cameras
+5. DJI Mavic 3 Pro Drone — $1,650 — Cedar Park, TX — Electronics › Cameras
+6. Samsung 65" QLED 4K TV — $580 — South Lamar — Electronics › TVs
+7. iPad Pro 12.9" M2 (256GB, WiFi) — $750 — Travis Heights — Electronics › Tablets
+8. Dell XPS 15 (Intel i9, 32GB RAM) — $1,100 — Round Rock, TX — Electronics › Laptops
+9. Focusrite Scarlett 2i2 4th Gen — $120 — North Loop — Electronics › Studio Equipment
+10. Beyerdynamic DT 770 Pro 80Ω Headphones — $130 — Cherrywood — Electronics › Headphones
+11. PS5 Slim Digital Edition + 2 Controllers — $430 — Pflugerville, TX — Electronics › Gaming
+12. ROG Zephyrus G14 Gaming Laptop (RTX 4070) — $1,280 — Domain Area — Electronics › Laptops
+
+### Musical Instruments
+13. Vintage Fender Stratocaster (1998 MIJ) — $950 — East Austin — Instruments › Electric Guitars
+14. Roland RD-88 Stage Piano — $1,400 — South Congress — Instruments › Keyboards
+15. Mesa Boogie Mark V 35W Combo Amp — $1,800 — Cherrywood — Instruments › Amps
+16. PRS SE Custom 24 Electric Guitar — $620 — Hyde Park — Instruments › Electric Guitars
+17. Yamaha HS8 Studio Monitors (pair) — $480 — Zilker — Instruments › Studio Equipment
+18. Moog Grandmother Semi-Modular Synth — $850 — East Riverside — Instruments › Synthesizers
+19. Pearl Export EXX 5-piece Drum Kit — $490 — Pflugerville, TX — Instruments › Drums
+20. Boss GT-1000 Guitar Effects Processor — $360 — North Loop — Instruments › Effects Pedals
+21. Taylor 214ce Acoustic-Electric Guitar — $780 — Bouldin Creek — Instruments › Acoustic Guitars
+22. Arturia MiniLab MkII + Analog Lab — $75 — UT Area — Instruments › Keyboards
+
+### Event Tickets
+23. Austin City Limits Festival 3-Day Pass (Wknd 2) — $380 — East Austin — Tickets › Festivals
+24. Radiohead at Moody Center — Floor GA — $220/ea — Downtown — Tickets › Concerts
+25. Texas Longhorns vs. Alabama Football — $340/pair — UT Campus — Tickets › Sports
+26. Austin FC vs. LA Galaxy (Lower Bowl) — $95/ea — Q2 Stadium — Tickets › Sports
+27. SXSW 2026 Platinum Badge — $1,400 — Downtown Austin — Tickets › Festivals
+28. Ari Lennox at Stubb's Outdoor — $65/ea — Red River — Tickets › Concerts
+
+### Jobs & Gigs
+29. Senior React Developer — $140k–$160k — Remote/Austin — Jobs › Full-Time
+30. Weekend Barista — $18/hr + tips — South Congress — Jobs › Part-Time
+31. Freelance UI/UX Designer — 3-month contract — Remote — Jobs › Contract
+32. Austin Moving Help (6hr Sat slot) — $45/hr — Austin Metro — Jobs › Gigs
+
+### Rooms & Rentals
+33. 1BR Apartment on South Lamar — $1,450/mo — South Lamar — Rentals › 1BR
+34. Private Room in Co-Living House (East Austin) — $875/mo — East Austin — Rentals › Room for Rent
+35. Studio Apartment (Mueller) — $1,150/mo — Mueller District — Rentals › Studio
+36. Guest House / ADU (Bouldin Creek) — $1,600/mo — Bouldin Creek — Rentals › ADU
+
+### Furniture
+37. Mid-Century Modern Walnut Coffee Table — $320 — Travis Heights — Furniture
+38. West Elm Sectional Sofa (slate grey) — $680 — Tarrytown — Furniture
+39. Restoration Hardware Dining Table + 6 Chairs — $1,100 — Westlake Hills — Furniture
+40. IKEA KALLAX 4x4 Shelf Unit (birch) — $60 — UT Area — Furniture
+
+### Free Items
+41. Free: Working LG 32" Monitor — $0 — North Austin — Free
+42. Free: Moving Boxes (40 medium, 10 large) — $0 — Cedar Park, TX — Free
+
+### Wanted Listings
+43. Wanted: iPad Air 5th Gen (any color, 64GB+) — Austin Metro — Wanted
+44. Wanted: Road Bike (56cm–58cm frame) — Austin Metro — Wanted
+
+### Clothing & Accessories
+45. Levi's 501 Shrink-to-Fit 34×32 (Unworn) — $60 — South Congress — Clothing
+
+### Home & Garden
+46. KitchenAid Artisan 5Qt Stand Mixer (Contour Silver) — $250 — Westlake Hills — Home & Garden
+
+---
+
+## Key Features (Technical Detail)
+
+### Interactive Map (/listings, /explore)
+- Powered by react-leaflet with CartoCDN Voyager tiles
+- Centred on Austin, TX: 30.2672° N, 97.7431° W at zoom 13
+- 46 coloured pins (green = in radius, red = outside radius), clustered on zoom-out
+- Click any pin → listing carousel appears in mobile bottom sheet, or detail panel on desktop
+- Privacy mode: sellers can hide their exact address — pins snap to a random point within a 0.5-mile radius circle
+- "Search as map moves" toggle refreshes listings as the user pans
+
+### Explore Feed (/explore)
+- Infinite scroll, 46+ listings rendered in batches of 12
+- Layout modes: Grid (2-col), Compact Image, Single Column, Compact Text
+- Filter by category and subcategory (e.g. Electronics › Headphones)
+- Sort by Most Recent, Closest First, Price: Low→High, Price: High→Low
+- Keyword search with instant filter
+
+### Messaging (/messages)
+- Full in-app chat with conversation list and message thread view
+- Listing context card appears at top of thread (photo, price, title)
+- Unread badge counts on sidebar and mobile nav
+- Sender can initiate from any listing detail page ("Message Seller" button)
+
+### Create Listing (/create)
+- 6 steps: Photos → Title → Price → Item Specifics → Description → Location
+- Photo carousel preview with cover photo designation
+- Floating label inputs for brand, model, screen size, colour, processor, carrier
+- Rich text description editor (bold, italic, underline, bullet list)
+- Integrated Leaflet map to pin pickup location (privacy mode available)
+- "Firm on Price" toggle
+- Real-time listing preview panel (desktop only, right column)
+
+### Seller Profiles (/profile)
+- Profile photo, display name, username, join date
+- Star rating and review count
+- Follower / following counts
+- Active listings grid
+- "Follow" and "Message" CTAs
+
+### Listyo Premium (/premium)
+- Boosted listing placement (featured in Trending and category carousels)
+- Advanced analytics: listing views, saves, message conversion rate
+- Priority customer support
+- Free with referral: one successful referral = one free month
+
+### Referral Programme (/referrals)
+- Unique shareable link per user
+- Both referrer and referee earn one free month of Premium on activation
+- No cap on referrals per user
+
+---
+
+## Accessibility Conformance
+
+- WCAG 2.1 AA targeted throughout
+- All icon-only buttons have explicit aria-label attributes
+- Sidebar and mobile nav have aria-current="page" on the active item
+- Mobile sidebar uses role="dialog" aria-modal="true" with a focus trap
+- <main> receives focus on every route change (screen-reader SPA pattern)
+- prefers-reduced-motion: all CSS transitions, animations, and Leaflet pan/zoom suppressed
+- aria-live="polite" region announces filter/sort result counts
+- All images have descriptive alt text
+- Colour contrast: all body text meets 4.5:1 minimum on both light and dark themes
+
+---
+
+## Technology Stack
+
+- **Framework:** React 18 + TypeScript + Vite
+- **Routing:** React Router v6 (Data mode)
+- **Styling:** Tailwind CSS v4 + CSS custom properties design system
+- **Map:** react-leaflet 4 + CartoCDN Voyager tiles
+- **Animation:** Motion (formerly Framer Motion)
+- **Icons:** Lucide React
+- **Font:** Helvetica Neue (300, 400, 500, 700)
+- **Deployment:** Static SPA (Vite build)
+
+---
+
+## Frequently Asked Questions
+
+**Q: What is Listyo?**
+A: Listyo is a free, social-first local marketplace for Austin, TX. Buyers and sellers discover, trade, and chat about items across electronics, furniture, musical instruments, event tickets, rooms for rent, jobs, and gigs.
+
+**Q: Is Listyo free to use?**
+A: Yes. Browsing, messaging, and creating listings are completely free. Listyo Premium (paid) adds boosted placement, analytics, and priority support.
+
+**Q: Where does Listyo operate?**
+A: Currently centred on Austin, TX and the surrounding metro — East Austin, South Congress, Downtown, Cedar Park, Round Rock, Mueller, Bouldin Creek, Travis Heights, Hyde Park, and Westlake Hills.
+
+**Q: How do I contact a seller?**
+A: Click any listing, then tap "Message Seller" to open a direct in-app chat. No phone number required.
+
+**Q: How do I list an item?**
+A: Go to listyo.com/create. Add photos, a title, price, condition, description, and pickup location. Publishing is free and instant.
+
+**Q: Does Listyo have a mobile app?**
+A: Listyo is a PWA optimised for mobile browsers — it works on iOS and Android without any download.
+
+**Q: How does the referral programme work?**
+A: Share your unique link from /referrals. When a friend signs up and creates their first listing, you both earn one free month of Listyo Premium.
+
+**Q: What is Listyo Premium?**
+A: A paid subscription offering boosted listing placement, advanced analytics (views, saves, message rate), and priority customer support.
+
+**Q: Can I hide my exact address?**
+A: Yes. Toggle "Privacy mode" when creating a listing. Your pin appears within a randomised 0.5-mile radius of your actual location — buyers see the neighbourhood, not your street.
+
+**Q: What payment methods are accepted between buyers and sellers?**
+A: Listyo does not process payments. Buyers and sellers agree on their preferred method (cash, Venmo, Zelle, PayPal) through in-app messaging.
+
+---
+
+## Contact & Social
+
+- Website: https://listyo.com
+- Twitter/X: https://x.com/listyo
+- Instagram: https://instagram.com/listyo
+- TikTok: https://tiktok.com/@listyo
+- Sitemap: https://listyo.com/sitemap.xml
+- RSS Feed: https://listyo.com/feed.xml

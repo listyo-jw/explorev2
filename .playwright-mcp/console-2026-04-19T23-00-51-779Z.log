@@ -1,0 +1,56 @@
+[     586ms] [LOG] Running frontend commit 9bda47be59ea666319d54a75365ce9ab5f4f7862 @ https://www.figma.com/make/2utNKoyGG0tE9Pnz6PMaqU/Listyo-MVP?preview-route=%2Fcreate:511
+[     924ms] [WARNING] Statsig is not ready to log exposures, will retry in 1 seconds @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[     931ms] [LOG] Loaded 40 scripts (6480892b), 40 from cache (6480892b) @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1021ms] [LOG] [import] git: 56f0127f61de16d14e4e1e1fe9419c0b5f25aeea, stamp: 1D77C81230093DE7 @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1095ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/statsig/v1_ruleset:0
+[    1095ms] [ERROR] Failed to fetch v1 ruleset: T: XHR for "/api/statsig/v1_ruleset" failed with status 401
+    at N (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1403:13521)
+    at async Object.R [as get] (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1403:13904)
+    at async https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1098:210007
+    at async _.validate (https://www.figma.com/webpack-artifacts/assets/figma_app-d890ac4834dcf4e7.min.js.br:201:189084)
+    at async b (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1364:185016)
+    at async A (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1364:184220)
+    at async Object.write (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1364:183839) @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1268ms] [INFO] [Fullscreen] Booting... (emscripten version 4.0.21) @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1298ms] [INFO] [GPU] graphicsAPI:"WebGL 2", vendor:"Google Inc. (Apple)", renderer:"ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)" version:"OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))" @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1298ms] [LOG] [Fullscreen] Ready in 183.8ms @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1389ms] [INFO] [FullscreenApp] calling setEditorTheme and setting preference light @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1399ms] [INFO] [MultiplayerSession] connecting to wss://www.figma.com/api/multiplayer/2utNKoyGG0tE9Pnz6PMaqU?role=editor&tracking_session_id=XDe2WrBeoO8hTtlx&version=151&recentReload=0&file-load-streaming-compression&client_release=9bda47be59ea666319d54a75365ce9ab5f4f7862 @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1401ms] [INFO] [FullscreenApp] calling setEditorTheme and setting preference light @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1510ms] [INFO] [Sprigma] Sprig SDK is ready @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    1531ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/folders/538465426:0
+[    1547ms] T: XHR for "/api/folders/538465426" failed with status 401
+    at N (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1403:13521)
+    at async Object.R [as get] (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1403:13904)
+    at async https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1098:162697
+    at async _.validate (https://www.figma.com/webpack-artifacts/assets/figma_app-d890ac4834dcf4e7.min.js.br:201:189084)
+    at async h.fetchObject (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:349:152543)
+    at async f (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:349:132849)
+[    1561ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/make/make_libraries?file_key=2utNKoyGG0tE9Pnz6PMaqU:0
+[    1594ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/plans/06addb47-ff0f-4421-b4cd-d3a01cf00e48/npm_private_registry/scopes:0
+[    2008ms] [INFO] [MultiplayerSession] Joining file version 106 (initial load) @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    2413ms] [LOG] Migration succeeded: context: fullscreen_migrate_SceneGraphManager, version: 106, duration: 0ms. @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    3071ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/make/ds_import_libraries?:0
+[    3071ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/user/plans:0
+[    3071ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/integrations/supabase/2utNKoyGG0tE9Pnz6PMaqU/connection:0
+[    3072ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/make/make_libraries?file_key=2utNKoyGG0tE9Pnz6PMaqU&source_code_library_keys%5B%5D=lk-1d429e0519d681dce783ebab952707ae2232896b9c4a5b7c0603089e842d2fdd46f4b91ce75dba511d6a1c5cfb2cf14da72b9dccbfa26eb431dda05ad594ee7c:0
+[    3094ms] [LOG] [Fullscreen] loadtime=2.42s maxmem=332258268 @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    3103ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/user/plans:0
+[    3115ms] [LOG] Sentry event id: 6ea8c464a3e44b21a18c31670828cb61 @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    3169ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/user/plans:0
+[    3213ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.figma.com/api/make/2utNKoyGG0tE9Pnz6PMaqU/cached_preview_urls?source_code_hash=e9fcc5f128aa9cd6ca4d64209696f5c45dccbea8:0
+[    3331ms] [LOG] [devtools] Initialized LS @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    3351ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/ai_chat/2utNKoyGG0tE9Pnz6PMaqU/message_content_blobs/8b4a7934-2f68-4b5b-9fc2-11c2dfa43280?file_key=2utNKoyGG0tE9Pnz6PMaqU&thread_id=8b4a7934-2f68-4b5b-9fc2-11c2dfa43280:0
+[    3398ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/rev/2utNKoyGG0tE9Pnz6PMaqU/code_snapshot/3ad546ad71ed890c9a7582d7b13b7aade6e2ea34f7a4d08c492e79008ffc69e4:0
+[    3398ms] [WARNING] Failed to fetch snapshot files: T: XHR for "/api/rev/2utNKoyGG0tE9Pnz6PMaqU/code_snapshot/3ad546ad71ed890c9a7582d7b13b7aade6e2ea34f7a4d08c492e79008ffc69e4" failed with status 401
+    at N (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1403:13521)
+    at async Object.R [as get] (https://www.figma.com/webpack-artifacts/assets/8228-5ab374f8953946ba.min.js.br:1403:13904)
+    at async https://www.figma.com/webpack-artifacts/assets/7902-1f1c7f1bda17abfc.min.js.br:3:1767
+    at async https://www.figma.com/webpack-artifacts/assets/9831-31c3f81a862bf577.min.js.br:3:140510
+    at async https://www.figma.com/webpack-artifacts/assets/7902-1f1c7f1bda17abfc.min.js.br:3:2275
+    at async v (https://www.figma.com/webpack-artifacts/assets/9831-31c3f81a862bf577.min.js.br:3:139928)
+    at async https://www.figma.com/webpack-artifacts/assets/9831-31c3f81a862bf577.min.js.br:3:116604 @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    3398ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/users/batched?user_ids=1560028659365169746%2C1047918008453361618:0
+[    3398ms] [WARNING] Failed to get public users @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    3642ms] [LOG] [devtools] Initialized LS @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53
+[    4132ms] [WARNING] Too many elapsed hits of react since last report @ https://www.figma.com/webpack-artifacts/assets/vendor-core-34edd2c749031eb9.min.js.br:53

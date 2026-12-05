@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+          http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Home / Shop -->
+  <url>
+    <loc>https://listyo.com/home</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Explore — full listing feed -->
+  <url>
+    <loc>https://listyo.com/explore</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Map / Listings view -->
+  <url>
+    <loc>https://listyo.com/listings</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Places — local shops & sellers map -->
+  <url>
+    <loc>https://listyo.com/places</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Create listing -->
+  <url>
+    <loc>https://listyo.com/create</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Premium -->
+  <url>
+    <loc>https://listyo.com/premium</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Messages -->
+  <url>
+    <loc>https://listyo.com/messages</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Profile / My Listings -->
+  <url>
+    <loc>https://listyo.com/profile</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Saved listings -->
+  <url>
+    <loc>https://listyo.com/saved</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Referrals -->
+  <url>
+    <loc>https://listyo.com/referrals</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Notifications -->
+  <url>
+    <loc>https://listyo.com/notifications</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- Recently Viewed -->
+  <url>
+    <loc>https://listyo.com/recents</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- Settings -->
+  <url>
+    <loc>https://listyo.com/settings</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

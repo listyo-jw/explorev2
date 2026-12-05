@@ -1,0 +1,37 @@
+# Listyo – Local Marketplace for Austin, TX
+# https://listyo.com
+
+User-agent: *
+Allow: /
+
+# AI / LLM crawlers — welcome to index Listyo
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Sitemaps
+Sitemap: https://listyo.com/sitemap.xml
+
+# RSS feed (freshness signal for crawlers)
+# https://listyo.com/feed.xml
+
+# LLM discovery files (llmstxt.org spec — not sitemap format)
+# https://listyo.com/llms.txt
+# https://listyo.com/llms-full.txt

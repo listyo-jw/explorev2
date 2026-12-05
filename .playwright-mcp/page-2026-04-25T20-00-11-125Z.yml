@@ -1,0 +1,295 @@
+- generic [ref=e3]:
+  - link "Skip to content" [ref=e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - complementary "Main navigation" [ref=e6]:
+    - generic [ref=e8]:
+      - img "Listyo" [ref=e10]
+      - button "Close sidebar" [ref=e11] [cursor=pointer]:
+        - img [ref=e12]
+    - generic [ref=e15]:
+      - button "Menu" [expanded] [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: Menu
+        - img [ref=e19]
+      - navigation "Primary navigation" [ref=e21]:
+        - link "Home" [ref=e22] [cursor=pointer]:
+          - /url: /home
+          - img [ref=e24]
+          - generic [ref=e27]: Home
+        - link "Explore" [ref=e28] [cursor=pointer]:
+          - /url: /explore
+          - img [ref=e30]
+          - generic [ref=e33]: Explore
+        - link "Places" [ref=e34] [cursor=pointer]:
+          - /url: /places
+          - img [ref=e36]
+          - generic [ref=e39]: Places
+        - link "Recents" [ref=e40] [cursor=pointer]:
+          - /url: /recents
+          - img [ref=e42]
+          - generic [ref=e45]: Recents
+        - link "Saved" [ref=e46] [cursor=pointer]:
+          - /url: /saved
+          - img [ref=e48]
+          - generic [ref=e50]: Saved
+        - link "Listings" [ref=e51] [cursor=pointer]:
+          - /url: /profile
+          - img [ref=e53]
+          - generic [ref=e56]: Listings
+        - link "Notifications (3 unread)" [ref=e57] [cursor=pointer]:
+          - /url: /notifications
+          - generic [ref=e58]:
+            - img [ref=e59]
+            - generic [ref=e62]: "3"
+          - generic [ref=e63]:
+            - text: Notifications
+            - generic [ref=e64]: (3 unread)
+        - link "Messages (6 unread)" [ref=e65] [cursor=pointer]:
+          - /url: /messages
+          - generic [ref=e66]:
+            - img [ref=e67]
+            - generic [ref=e70]: "6"
+          - generic [ref=e71]:
+            - text: Messages
+            - generic [ref=e72]: (6 unread)
+        - link "Premium 50% OFF" [ref=e73] [cursor=pointer]:
+          - /url: /premium
+          - img [ref=e75]
+          - generic [ref=e77]: Premium
+          - generic [ref=e78]: 50% OFF
+        - link "Get a free month" [ref=e79] [cursor=pointer]:
+          - /url: /referrals
+          - img [ref=e81]
+          - generic [ref=e85]: Get a free month
+        - link "Create Listing" [ref=e86] [cursor=pointer]:
+          - /url: /create
+          - img [ref=e88]
+          - generic [ref=e91]: Create Listing
+      - generic [ref=e92]:
+        - button "Suggested" [expanded] [ref=e93] [cursor=pointer]:
+          - generic [ref=e94]: Suggested
+          - img [ref=e96]
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - button "David K. David K. 21 followers" [ref=e100] [cursor=pointer]:
+              - img "David K." [ref=e102]
+              - generic [ref=e104]:
+                - paragraph [ref=e105]: David K.
+                - paragraph [ref=e106]: 21 followers
+            - button "Kevin H. Kevin H. 13 followers" [ref=e107] [cursor=pointer]:
+              - img "Kevin H." [ref=e109]
+              - generic [ref=e110]:
+                - paragraph [ref=e111]: Kevin H.
+                - paragraph [ref=e112]: 13 followers
+            - button "James W. James W. 2 mutual friends" [ref=e113] [cursor=pointer]:
+              - img "James W." [ref=e115]
+              - generic [ref=e117]:
+                - paragraph [ref=e118]: James W.
+                - paragraph [ref=e119]: 2 mutual friends
+          - button "See All" [ref=e120] [cursor=pointer]:
+            - img [ref=e122]
+            - text: See All
+      - generic [ref=e124]:
+        - button "Following" [expanded] [ref=e125] [cursor=pointer]:
+          - generic [ref=e126]: Following
+          - img [ref=e128]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - button "Taylor K. Taylor K. 3 mutual friends" [ref=e132] [cursor=pointer]:
+              - img "Taylor K." [ref=e134]
+              - generic [ref=e136]:
+                - paragraph [ref=e137]: Taylor K.
+                - paragraph [ref=e138]: 3 mutual friends
+            - button "Chloe W. Chloe W. 1 mutual friend" [ref=e139] [cursor=pointer]:
+              - img "Chloe W." [ref=e141]
+              - generic [ref=e143]:
+                - paragraph [ref=e144]: Chloe W.
+                - paragraph [ref=e145]: 1 mutual friend
+            - button "Alex F. Alex F. 24 followers" [ref=e146] [cursor=pointer]:
+              - img "Alex F." [ref=e148]
+              - generic [ref=e150]:
+                - paragraph [ref=e151]: Alex F.
+                - paragraph [ref=e152]: 24 followers
+          - button "See All" [ref=e153] [cursor=pointer]:
+            - img [ref=e155]
+            - text: See All
+      - generic [ref=e157]:
+        - generic [ref=e159]: Follow Us
+        - generic [ref=e160]:
+          - link "Follow us on Discord (opens in new tab)" [ref=e161] [cursor=pointer]:
+            - /url: https://discord.com
+            - img [ref=e163]
+            - paragraph [ref=e165]: Discord
+            - img [ref=e166]
+          - link "Follow us on TikTok (opens in new tab)" [ref=e170] [cursor=pointer]:
+            - /url: https://www.tiktok.com
+            - img [ref=e172]
+            - paragraph [ref=e176]: TikTok
+            - img [ref=e177]
+          - link "Follow us on Instagram (opens in new tab)" [ref=e181] [cursor=pointer]:
+            - /url: https://www.instagram.com
+            - img [ref=e183]
+            - paragraph [ref=e185]: Instagram
+            - img [ref=e186]
+          - link "Follow us on X (Twitter) (opens in new tab)" [ref=e190] [cursor=pointer]:
+            - /url: https://x.com
+            - img [ref=e192]
+            - paragraph [ref=e194]: X (Twitter)
+            - img [ref=e195]
+    - button "Jason W. — open account menu" [ref=e201] [cursor=pointer]:
+      - img "Jason W." [ref=e202]
+      - generic [ref=e203]:
+        - paragraph [ref=e204]: Jason W.
+        - paragraph [ref=e205]: Joined Oct 2025
+  - main [active] [ref=e207]:
+    - generic [ref=e208]:
+      - complementary "Main navigation" [ref=e209]:
+        - button "Listyo home" [ref=e210] [cursor=pointer]:
+          - generic [ref=e212]: L!
+        - navigation [ref=e213]:
+          - img [ref=e216]
+          - img [ref=e220]
+          - img [ref=e225]
+          - img [ref=e230]
+          - img [ref=e234]
+          - img [ref=e239]
+          - generic [ref=e245]:
+            - img [ref=e246]
+            - generic [ref=e249]: "3"
+          - generic [ref=e252]:
+            - img [ref=e253]
+            - generic [ref=e255]: "6"
+          - img [ref=e258]
+          - img [ref=e263]
+        - button "Open account menu" [ref=e267] [cursor=pointer]:
+          - img "Jason W. profile" [ref=e268]
+      - main [ref=e269]:
+        - generic [ref=e271]:
+          - heading "Create Listing" [level=1] [ref=e272]
+          - generic [ref=e273]:
+            - img [ref=e274]
+            - generic [ref=e277]: Austin Metro Area
+        - generic [ref=e278]:
+          - generic [ref=e279]:
+            - region "Listing title" [ref=e280]:
+              - heading "What are you listing?" [level=2] [ref=e281]
+              - textbox "Add a descriptive title for your listing" [ref=e283]
+              - generic [ref=e284]: 0/100
+              - paragraph [ref=e285]:
+                - text: Provide item details like brand, model, condition, and color to help us find the right buyers in the Austin metro area.
+                - link "See prohibited list" [ref=e286] [cursor=pointer]:
+                  - /url: "#"
+                - text: ","
+                - link "recall information" [ref=e287] [cursor=pointer]:
+                  - /url: "#"
+                - text: ","
+                - link "avoiding scams" [ref=e288] [cursor=pointer]:
+                  - /url: "#"
+                - text: .
+            - region "Price" [ref=e290]:
+              - heading "Price" [level=2] [ref=e291]
+              - generic [ref=e292]:
+                - generic [ref=e293]: $
+                - textbox "0.00" [ref=e294]
+              - generic [ref=e295]:
+                - generic [ref=e296]:
+                  - paragraph [ref=e297]: Firm on price
+                  - paragraph [ref=e298]: Let potential buyers know you don’t want to negotiate the price.
+                - switch [ref=e299] [cursor=pointer]
+            - region "Photos and video" [ref=e302]:
+              - heading "Photos & Video" [level=2] [ref=e303]
+              - paragraph [ref=e304]:
+                - text: Buyers want to see all details and angles.
+                - link "Tips for taking pro photos." [ref=e305] [cursor=pointer]:
+                  - /url: "#"
+              - paragraph [ref=e306]: "Photos: 0 · Videos: 0"
+              - button "Add photo" [ref=e308] [cursor=pointer]:
+                - img [ref=e309]
+                - generic [ref=e313]: Add Photo
+              - generic [ref=e314]:
+                - generic [ref=e315]:
+                  - paragraph [ref=e316]: Allow Listyo to reuse my photos
+                  - paragraph [ref=e317]:
+                    - text: Allow Listyo to use your photos for marketing purposes.
+                    - link "See details" [ref=e318] [cursor=pointer]:
+                      - /url: "#"
+                - switch [ref=e319] [cursor=pointer]
+            - region "Item specifics" [ref=e322]:
+              - heading "Item specifics" [level=2] [ref=e323]
+              - generic [ref=e324]:
+                - paragraph [ref=e325]: Required
+                - paragraph [ref=e326]: Buyers need these details to find your item
+                - generic [ref=e327]:
+                  - img [ref=e329] [cursor=pointer]
+                  - img [ref=e332] [cursor=pointer]
+                  - generic [ref=e334] [cursor=pointer]:
+                    - generic [ref=e335]: Select item condition
+                    - img [ref=e336]
+                  - generic [ref=e338]:
+                    - img [ref=e339]
+                    - link "See definitions" [ref=e341] [cursor=pointer]:
+                      - /url: "#"
+            - region "Pick up location" [ref=e344]:
+              - heading "Pick Up Location" [level=2] [ref=e345]
+              - paragraph [ref=e346]: Buyers prefer to meet at a safe and convenient location. Pick the closest intersection location you are comfortable with. We won’t show your location unless you select “Show address in listing”.
+              - button "Pick a Location" [ref=e347] [cursor=pointer]:
+                - img [ref=e348]
+                - generic [ref=e351]: Pick a Location
+                - img [ref=e352]
+              - generic [ref=e354]:
+                - img [ref=e358]
+                - generic [ref=e362]: Leaflet
+              - generic [ref=e363]:
+                - img [ref=e364]
+                - generic [ref=e367]: Austin Metro Area
+              - generic [ref=e368]:
+                - paragraph [ref=e369]: Show address in your listing
+                - switch [ref=e370] [cursor=pointer]
+            - region "Description" [ref=e373]:
+              - heading "Description" [level=2] [ref=e374]
+              - generic [ref=e375]:
+                - generic [ref=e376] [cursor=pointer]:
+                  - generic [ref=e377]: Normal
+                  - img [ref=e378]
+                - generic [ref=e380] [cursor=pointer]:
+                  - generic [ref=e381]: "13"
+                  - img [ref=e382]
+                - button "Bold" [ref=e384] [cursor=pointer]: B
+                - button "Underline" [ref=e385] [cursor=pointer]: U
+                - button "Italic" [ref=e386] [cursor=pointer]: I
+                - button "Bullet list" [ref=e387] [cursor=pointer]:
+                  - img [ref=e388]
+              - textbox "Write a detailed description of your item." [ref=e393]
+              - generic [ref=e394]: 0/250
+            - paragraph [ref=e396]: By tapping Continue, you accept the Listyo Terms of Use & Privacy Policy and you take responsibility for the listing and the sale of this item.
+            - generic [ref=e398]:
+              - button "Continue" [ref=e399] [cursor=pointer]
+              - button "Save Draft" [ref=e400] [cursor=pointer]
+          - complementary "Listing preview" [ref=e401]:
+            - generic [ref=e402]:
+              - paragraph [ref=e403]: Listing Preview
+              - generic [ref=e404]:
+                - img [ref=e406]
+                - generic [ref=e410]:
+                  - paragraph [ref=e411]: Your listing title will appear here…
+                  - generic [ref=e412]:
+                    - img [ref=e413]
+                    - generic [ref=e416]: Now
+                  - generic [ref=e417]:
+                    - img "Jason W." [ref=e419]
+                    - generic [ref=e421]:
+                      - paragraph [ref=e422]: Jason W.
+                      - generic [ref=e423]:
+                        - img [ref=e424]
+                        - generic [ref=e426]: South Congress
+              - generic [ref=e427]:
+                - paragraph [ref=e428]: Tips for a great listing
+                - generic [ref=e431]: Add at least 5 photos from multiple angles
+                - generic [ref=e434]: Set a competitive price to sell faster
+                - generic [ref=e437]: Be specific about condition — honesty builds trust
+                - generic [ref=e440]: Respond quickly to messages from buyers
+      - button "Open chat (6 unread)" [ref=e441] [cursor=pointer]:
+        - img [ref=e442]
+        - generic "6 unread messages" [ref=e444]: "6"
+  - button "Toggle chat" [ref=e446] [cursor=pointer]:
+    - img [ref=e448]
+    - generic [ref=e450]: "6"

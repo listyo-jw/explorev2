@@ -1,0 +1,105 @@
+# Listyo — Local Marketplace for Austin, TX
+> Listyo is a community-driven local marketplace where people in Austin, Texas buy, sell, and discover unique items from verified local sellers. Think of it as a social-first Craigslist — with seller profiles, real-time chat, an interactive map, and a curated feed of trending local listings.
+
+## What is Listyo?
+Listyo is a free web application for discovering and trading local goods and services in the Austin, TX metro area. Users can browse 46 active listings on an interactive map, explore curated category feeds, save items, follow local sellers, and message buyers or sellers directly inside the app. Listings span a wide range of categories including electronics, furniture, musical instruments, event tickets, rentals, jobs, and gigs.
+
+## Who is Listyo for?
+- **Buyers** looking for unique, affordable local finds near Austin, TX
+- **Sellers** who want to reach local buyers quickly with zero listing fees
+- **Renters** searching for rooms, apartments, guest houses, and ADUs in the Austin area
+- **Music lovers** hunting for guitars, keyboards, drums, amps, and pro audio gear
+- **Event-goers** seeking concert, festival, sports, comedy, and theater tickets
+- **Freelancers** finding local gigs, part-time, full-time, and contract work
+
+## Categories Available on Listyo
+Listyo supports the following top-level categories, each with detailed subcategories:
+
+### Electronics
+Laptops, phones, tablets, cameras, drones, headphones, speakers, studio equipment, mixers, microphones, PA systems, gaming consoles, VR/AR gear, and PC peripherals.
+
+### Musical Instruments
+Electric guitars, acoustic guitars, bass guitars, classical guitars, keyboards, pianos, synthesizers, drums, percussion, drum machines, amplifiers, and guitar effects pedals.
+
+### Event Tickets
+Concerts, live music, festivals, sports events, comedy shows, theater, opera, and dance performances in and around Austin, TX.
+
+### Jobs & Gigs
+Full-time positions, part-time roles, freelance contracts, and one-off gigs posted by local Austin businesses and individuals.
+
+### Rooms & Rentals
+Rooms for rent, studio apartments, 1-bedroom apartments, 2-bedroom apartments, houses for rent, and guest houses / ADUs in the Austin metro.
+
+### Furniture
+Sofas, chairs, tables, beds, dressers, desks, and home décor items from local Austin sellers.
+
+### Free Items
+Furniture, electronics, clothing, and miscellaneous items listed at no cost by sellers clearing space.
+
+### Wanted
+Listings from buyers actively seeking electronics, furniture, clothing, and vehicles — a reverse marketplace for requests.
+
+## Key Features
+- **Interactive Map** (`/listings`): Browse all active listings pinned on a real tile map centred on Austin, TX (30.2672° N, 97.7431° W). Click any pin to preview the listing.
+- **Explore Feed** (`/explore`): Infinite-scroll feed of all 46+ listings, filterable by category (Electronics, Instruments, Jobs, Rentals, Tickets, Wanted, Free) and sortable by Most Recent, Price Low→High, Price High→Low, and Closest First.
+- **Shop / Home** (`/home`): Curated carousels — Best Deals, Just Listed, Trending in Austin, category-specific feeds, and a Brands We Like section.
+- **Saved** (`/saved`): Bookmark any listing to revisit later.
+- **Messages** (`/messages`): Full in-app chat system for buyer–seller communication, with read receipts and unread badge counts.
+- **Create Listing** (`/create`): Step-by-step form to post a new item for sale — photos, price, condition, description, pickup details, and payment preferences.
+- **Seller Profiles** (`/profile`): Public profile pages showing a seller's active listings, follower count, rating, and join date.
+- **Places** (`/places`): Discover local shops, pop-ups, and sellers near you on a neighbourhood map of Austin.
+- **Referrals** (`/referrals`): Invite friends and earn a free month of Listyo Premium for every successful referral.
+- **Premium** (`/premium`): Boosted listing placement, advanced analytics, and priority customer support.
+
+## Representative Listings (as of March 2026)
+- MacBook Pro 14" (M4, 2024) — $1,200 — Austin, TX — Electronics › Laptops
+- Vintage Fender Stratocaster Guitar (1998 MIJ) — $950 — East Austin — Instruments › Electric Guitars
+- Roland RD-88 Stage Piano — $1,400 — South Congress — Instruments › Keyboards
+- iPhone 15 Pro Max 256GB — $999 — Downtown Austin — Electronics › Phones
+- Mid-Century Modern Walnut Coffee Table — $320 — Travis Heights — Furniture
+- 1BR Apartment on South Lamar — $1,450/mo — South Lamar — Rentals
+- Austin City Limits Festival 3-Day Pass — $380 — East Austin — Tickets › Festivals
+- Sony WH-1000XM5 Headphones — $199 — Mueller — Electronics › Headphones
+- Nikon Z6 III Mirrorless Camera — $2,100 — Bouldin Creek — Electronics › Cameras
+- Mesa Boogie Mark V Amplifier — $1,800 — Cherrywood — Instruments › Amps & Pedals
+- SXSW 2026 Platinum Badge — $1,400 — Downtown Austin — Tickets › Festivals
+- Guest House / ADU (Bouldin Creek) — $1,600/mo — Bouldin Creek — Rentals › ADU
+- Senior React Developer — $140k–$160k — Remote/Austin — Jobs › Full-Time
+- Moog Grandmother Semi-Modular Synth — $850 — East Riverside — Instruments › Synthesizers
+- KitchenAid Artisan 5Qt Stand Mixer — $250 — Westlake Hills — Home & Garden
+
+## How to Use Listyo
+1. Visit https://listyo.com/explore to browse all current listings.
+2. Use the category pills to filter by Electronics, Instruments, Tickets, Jobs, Rentals, Wanted, or Free.
+3. Click any listing card to open the full detail view with photos, description, pickup info, and seller profile.
+4. Click "Message" to open a direct chat with the seller.
+5. Click the heart icon to save a listing to /saved for later.
+6. Navigate to /listings to see all items pinned on the Austin map.
+7. Use /create to post your own item for sale — it's free.
+
+## Sitemap
+- https://listyo.com/home — Shop home with trending carousels
+- https://listyo.com/explore — Full listing feed with filters
+- https://listyo.com/listings — Interactive map view
+- https://listyo.com/places — Local shops and sellers map
+- https://listyo.com/saved — Saved/bookmarked listings
+- https://listyo.com/messages — In-app messaging
+- https://listyo.com/create — Create a new listing
+- https://listyo.com/profile — Seller profile and my listings
+- https://listyo.com/premium — Premium subscription
+- https://listyo.com/referrals — Referral programme
+- https://listyo.com/settings — Account settings
+
+## Extended Documentation
+For the full product specification including all 46 listings, complete category taxonomy, accessibility conformance notes, and technology stack — see the extended LLM file:
+- https://listyo.com/llms-full.txt
+
+## RSS Feed
+Latest listings and product updates:
+- https://listyo.com/feed.xml
+
+## Contact & Social
+- Website: https://listyo.com
+- Twitter/X: https://x.com/listyo
+- Instagram: https://instagram.com/listyo
+- TikTok: https://tiktok.com/@listyo

@@ -1,0 +1,8 @@
+- generic [ref=e5]:
+  - status
+  - group [ref=e25]:
+    - alert [ref=e27]
+    - alert [ref=e29]
+  - toolbar "Help/zoom toolbar" [ref=e33]:
+    - button "Help" [ref=e35]:
+      - img
